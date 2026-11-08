@@ -56,6 +56,11 @@
 
 这里仅保留最近完成和明确暂停的事项。历史 `[ ]` 保留在[执行记录](archive/EXECUTION_LOG.md)，不自动成为当前待办。每次完成本仓库任务前核对本节，以真实结果标记日期、证据和验证范围。
 
+### 当前实验
+
+- [x] 2026-11-07：只读核算 2026-10 TDR 后低 HtoD 会话的 Flash-Next 日常请求，补出同会话 7381/6550/8561-token 长回答、专家命中、PCIe 路由条目和未配对的限制。证据：[旧证据](tobeo-20261107/pcie-resilience/old-evidence.md)及其原日志入口。仅回顾既有日志，未新增正常/异常链路性能对照。
+- [x] 2026-11-08 复核：按[实验计划](tobeo-20261107/pcie-resilience/experiment-plan.md)完成正常链路下 IQ3_S 的六次独立启动、十二条正式请求，记录模型/二进制 SHA-256、24.915755 GB/s 独立 HtoD、2975 个相同实际槽位及逐次输出。数字序列的六次输出相同；代码请求跨分工输出不同，已排除同输出速度配对。证据：[结果报告](tobeo-20261107/pcie-resilience/REVIEW.md)和本机 `runs/status.json`、响应与日志。仅覆盖 0.1.58、本机、正常链路、两个 384-token 合成请求；没有模拟 TDR 或验收慢链路因果效应。两次请求前失败保留在 `runs-failed-01/02/`。
+
 ### 暂停事项
 
 - [ ] Unsloth Qwen3.8-Flash-Next Dynamic v3.1 `UD-IQ3_XXS` 四分片下载与校验。2026-11-07 因 ModelScope 直连速度过慢按用户要求暂停；部分文件保留在 `D:\Models\Qwen\Qwen3.8-Flash-Next-Unsloth-UD-IQ3_XXS-v31`。未完成全量下载、校验或模型运行；不自动恢复。详情见[原始清单](archive/EXECUTION_LOG.md)。

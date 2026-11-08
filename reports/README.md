@@ -11,6 +11,8 @@
 
 截至 2026-11-07：源码已合并上游 0.2.12，CUDA 0.1.58 的三个引擎目标及三类模型短请求在本机通过，见[状态文件](../build-native-baseline/merge-c4d90462/status.json)。这不是长上下文或性能验收。Unsloth `UD-IQ3_XXS` 下载按用户要求暂停。Qwen3.6 迟启动诊断已按[收尾决定](tobeo-20261101/qwen36-wpr-review/DECISION.md)停止自动延伸，原版根因及新加速仍未确认。
 
+本机 [PCIe 带宽与专家分工实验](tobeo-20261107/pcie-resilience/experiment-plan.md)已完成有界复核：旧低带宽会话的只读核算见[旧证据](tobeo-20261107/pcie-resilience/old-evidence.md)，正常链路下的固定配置对照见[结果报告](tobeo-20261107/pcie-resilience/REVIEW.md)。该实验没有复现 TDR 后的慢链路。
+
 ## 归档
 
 - [旧版研究方案与阶段判断](archive/INFERENCE_RESEARCH_PLAN_LEGACY_20261107.md)
