@@ -104,3 +104,10 @@ follow it whether a person or an agent writes the text. The short version:
 
 - 每次完成本仓库任务前，检查 [reports/INFERENCE_RESEARCH_PLAN.md](reports/INFERENCE_RESEARCH_PLAN.md) 的清单，并将本次实际完成的项目标记为 `[x]`。
 - 以真实运行结果和报告为依据，注明完成日期、证据入口与验证范围。部分完成的项目保留 `[ ]` 并说明进度；不把准备步骤、旧测量或局部验证当作整个阶段完成。
+
+## 本机 GPU 实验启动前检查
+
+- Windows 源码构建的后台服务要为子进程设置 CUDA DLL 路径，并在启动前检查所需 DLL 可找到。2026-11-07 的一次启动因缺少 `cublas64_13.dll` 在正式请求前退出，见 `reports/tobeo-20261107/pcie-resilience/runs-failed-01/`。
+- 不要把预算参数当成实际分配量：`--expert-cache` 是最大专家块等价预算，启动日志中的实际槽位和显存余量才是实验门槛。2026-11-07 的一次启动因实际 3896 槽、仅 485 MiB 余量而在请求前停止，见 `runs-failed-02/`。
+- 不要把 `--conversation-cache-mib 0` 当成关闭所有 prompt 复用；默认的 `--prompt-cache` 仍可复用 checkpoint。根据实验目的显式设置 `--prompt-cache 0`，或逐次记录 `cache_n` 并分别解释 TTFT/prefill 与 decode。2026-11-08 的漂移实验因此在第二条探针误停，见 `reports/tobeo-20261108/request-drift/runs-failed-01/`。
+- 后台实验先用一条真实请求校验响应、计时、实际资源分配与缓存行为，再进入完整矩阵；失败记录单独保留，不覆盖。
