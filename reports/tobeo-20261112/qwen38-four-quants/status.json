@@ -1,0 +1,46 @@
+{
+  "phase": "complete",
+  "source": "ModelScope direct; requests trust_env=False; no proxy",
+  "files": {
+    "Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-00001-of-00002.gguf": {
+      "phase": "verified",
+      "bytes": 37623740192,
+      "total": 37623740192,
+      "sha256": "69820c02ec7d0b45ef2ebb19d6620299db749fe2aded7f39f93c6b88b199b720"
+    },
+    "Qwen3.8-Flash-Next-GSQ-RCO-IQ2_XS-00001-of-00002.gguf": {
+      "phase": "verified-existing",
+      "bytes": 39225954592,
+      "total": 39225954592
+    },
+    "Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf": {
+      "phase": "verified",
+      "bytes": 47039860096,
+      "total": 47039860096,
+      "retries": 6,
+      "last_error": "HTTPSConnectionPool(host='modelscope.cn', port=443): Max retries exceeded with url: /models/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF/resolve/e3a513b7830d32c0d87b07d54ca650cbc422cc26/IQ3_XXS/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x00000190FB79D7C0>: Failed to resolve 'modelscope.cn' ([Errno 11001] geta",
+      "sha256": "219ea929900dfa9ef091f3aa473fdba6874b65fcb36526d7d851ac9e95856d15"
+    },
+    "Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-00002-of-00002.gguf": {
+      "phase": "verified-local-reuse",
+      "bytes": 28800138432,
+      "sha256": "316b46f3a2dbd68c900f43136ab9449f9dcc3725dfd8c794847c204bc161e113",
+      "source": "D:\\Models\\Qwen\\Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S\\Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S-00002-of-00002.gguf"
+    },
+    "Qwen3.8-Flash-Next-GSQ-RCO-IQ2_XS-00002-of-00002.gguf": {
+      "phase": "verified-local-reuse",
+      "bytes": 28800138432,
+      "sha256": "316b46f3a2dbd68c900f43136ab9449f9dcc3725dfd8c794847c204bc161e113",
+      "source": "D:\\Models\\Qwen\\Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S\\Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S-00002-of-00002.gguf"
+    },
+    "Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00002-of-00002.gguf": {
+      "phase": "verified-local-reuse",
+      "bytes": 28800138432,
+      "sha256": "316b46f3a2dbd68c900f43136ab9449f9dcc3725dfd8c794847c204bc161e113",
+      "source": "D:\\Models\\Qwen\\Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S\\Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S-00002-of-00002.gguf"
+    }
+  },
+  "started_at": "2026-11-13T22:10:23.043735+08:00",
+  "updated_at": "2026-11-14T02:49:54.262554+08:00",
+  "completed_at": "2026-11-14T02:49:54.262554+08:00"
+}

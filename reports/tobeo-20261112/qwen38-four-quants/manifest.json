@@ -1,0 +1,73 @@
+{
+  "checked_at": "2026-11-13T22:10:23.600862+08:00",
+  "api": "https://modelscope.cn/api/v1/models/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF/repo/files?Recursive=true",
+  "files": [
+    {
+      "quant": "Q2_0",
+      "index": 1,
+      "path": "Q2_0/Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-00001-of-00002.gguf",
+      "name": "Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-00001-of-00002.gguf",
+      "size": 37623740192,
+      "sha256": "69820c02ec7d0b45ef2ebb19d6620299db749fe2aded7f39f93c6b88b199b720",
+      "revision": "c529e4fc7fccb4b91a0257f22eaf89189416cba9",
+      "url": "https://modelscope.cn/models/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF/resolve/c529e4fc7fccb4b91a0257f22eaf89189416cba9/Q2_0/Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-00001-of-00002.gguf",
+      "destination": "D:\\Models\\Qwen\\Qwen3.8-Flash-Next-GSQ-RCO-Q2_0\\Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-00001-of-00002.gguf"
+    },
+    {
+      "quant": "Q2_0",
+      "index": 2,
+      "path": "Q2_0/Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-00002-of-00002.gguf",
+      "name": "Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-00002-of-00002.gguf",
+      "size": 28800138432,
+      "sha256": "316b46f3a2dbd68c900f43136ab9449f9dcc3725dfd8c794847c204bc161e113",
+      "revision": "1ca645031d663489191a164a17e4adbd8d370d86",
+      "url": "https://modelscope.cn/models/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF/resolve/1ca645031d663489191a164a17e4adbd8d370d86/Q2_0/Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-00002-of-00002.gguf",
+      "destination": "D:\\Models\\Qwen\\Qwen3.8-Flash-Next-GSQ-RCO-Q2_0\\Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-00002-of-00002.gguf"
+    },
+    {
+      "quant": "IQ2_XS",
+      "index": 1,
+      "path": "IQ2_XS/Qwen3.8-Flash-Next-GSQ-RCO-IQ2_XS-00001-of-00002.gguf",
+      "name": "Qwen3.8-Flash-Next-GSQ-RCO-IQ2_XS-00001-of-00002.gguf",
+      "size": 39225954592,
+      "sha256": "92cee27ae5bbadcd732416a0f7a7f0acc092399dbbe8f5a5efa707c2ec0a49d7",
+      "revision": "2f6607b5aaa04365aa34db25f0e1227a4c649045",
+      "url": "https://modelscope.cn/models/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF/resolve/2f6607b5aaa04365aa34db25f0e1227a4c649045/IQ2_XS/Qwen3.8-Flash-Next-GSQ-RCO-IQ2_XS-00001-of-00002.gguf",
+      "destination": "D:\\Models\\Qwen\\Qwen3.8-Flash-Next-GSQ-RCO-IQ2_XS\\Qwen3.8-Flash-Next-GSQ-RCO-IQ2_XS-00001-of-00002.gguf"
+    },
+    {
+      "quant": "IQ2_XS",
+      "index": 2,
+      "path": "IQ2_XS/Qwen3.8-Flash-Next-GSQ-RCO-IQ2_XS-00002-of-00002.gguf",
+      "name": "Qwen3.8-Flash-Next-GSQ-RCO-IQ2_XS-00002-of-00002.gguf",
+      "size": 28800138432,
+      "sha256": "316b46f3a2dbd68c900f43136ab9449f9dcc3725dfd8c794847c204bc161e113",
+      "revision": "f1853d0f9b8146bb2551b7d379ea333587be76cc",
+      "url": "https://modelscope.cn/models/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF/resolve/f1853d0f9b8146bb2551b7d379ea333587be76cc/IQ2_XS/Qwen3.8-Flash-Next-GSQ-RCO-IQ2_XS-00002-of-00002.gguf",
+      "destination": "D:\\Models\\Qwen\\Qwen3.8-Flash-Next-GSQ-RCO-IQ2_XS\\Qwen3.8-Flash-Next-GSQ-RCO-IQ2_XS-00002-of-00002.gguf"
+    },
+    {
+      "quant": "IQ3_XXS",
+      "index": 1,
+      "path": "IQ3_XXS/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf",
+      "name": "Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf",
+      "size": 47039860096,
+      "sha256": "219ea929900dfa9ef091f3aa473fdba6874b65fcb36526d7d851ac9e95856d15",
+      "revision": "e3a513b7830d32c0d87b07d54ca650cbc422cc26",
+      "url": "https://modelscope.cn/models/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF/resolve/e3a513b7830d32c0d87b07d54ca650cbc422cc26/IQ3_XXS/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf",
+      "destination": "D:\\Models\\Qwen\\Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS\\Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf"
+    },
+    {
+      "quant": "IQ3_XXS",
+      "index": 2,
+      "path": "IQ3_XXS/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00002-of-00002.gguf",
+      "name": "Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00002-of-00002.gguf",
+      "size": 28800138432,
+      "sha256": "316b46f3a2dbd68c900f43136ab9449f9dcc3725dfd8c794847c204bc161e113",
+      "revision": "26dfa70d5c61d623f472c234462b8205ef3448e2",
+      "url": "https://modelscope.cn/models/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF/resolve/26dfa70d5c61d623f472c234462b8205ef3448e2/IQ3_XXS/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00002-of-00002.gguf",
+      "destination": "D:\\Models\\Qwen\\Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS\\Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00002-of-00002.gguf"
+    }
+  ],
+  "shared_local_source": "D:\\Models\\Qwen\\Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S\\Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S-00002-of-00002.gguf"
+}

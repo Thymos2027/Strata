@@ -1,0 +1,29 @@
+{
+  "phase": "downloading",
+  "source": "ModelScope direct; requests trust_env=False; no proxy",
+  "files": {
+    "Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-00001-of-00002.gguf": {
+      "phase": "retrying",
+      "bytes": 420478976,
+      "total": 37623740192,
+      "retries": 3,
+      "last_error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    },
+    "Qwen3.8-Flash-Next-GSQ-RCO-IQ2_XS-00001-of-00002.gguf": {
+      "phase": "retrying",
+      "bytes": 414187520,
+      "total": 39225954592,
+      "retries": 3,
+      "last_error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    },
+    "Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf": {
+      "phase": "retrying",
+      "bytes": 411041792,
+      "total": 47039860096,
+      "retries": 3,
+      "last_error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    }
+  },
+  "started_at": "2026-11-12T21:36:53.427039+08:00",
+  "updated_at": "2026-11-12T21:50:47.002985+08:00"
+}
