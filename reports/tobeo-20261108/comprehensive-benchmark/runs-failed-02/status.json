@@ -1,0 +1,6 @@
+{
+  "phase": "failed",
+  "at": "2026-11-08T15:04:00.418920+08:00",
+  "error": "only 335 MiB GPU memory free after preflight",
+  "traceback": "Traceback (most recent call last):\n  File \"E:\\Coder\\LLM\\Strata\\reports\\tobeo-20261108\\comprehensive-benchmark\\run_phase1.py\", line 150, in <module>\n    main()\n  File \"E:\\Coder\\LLM\\Strata\\reports\\tobeo-20261108\\comprehensive-benchmark\\run_phase1.py\", line 130, in main\n    preflight(config_path, env)\n  File \"E:\\Coder\\LLM\\Strata\\reports\\tobeo-20261108\\comprehensive-benchmark\\run_phase1.py\", line 105, in preflight\n    raise RuntimeError(f\"only {free} MiB GPU memory free after preflight\")\nRuntimeError: only 335 MiB GPU memory free after preflight\n"
+}

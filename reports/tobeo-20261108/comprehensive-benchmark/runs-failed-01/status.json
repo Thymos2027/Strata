@@ -1,0 +1,6 @@
+{
+  "phase": "failed",
+  "at": "2026-11-08T15:01:43.094132+08:00",
+  "error": "preflight answer, usage or engine timings failed validation",
+  "traceback": "Traceback (most recent call last):\n  File \"E:\\Coder\\LLM\\Strata\\reports\\tobeo-20261108\\comprehensive-benchmark\\run_phase1.py\", line 149, in <module>\n    main()\n  File \"E:\\Coder\\LLM\\Strata\\reports\\tobeo-20261108\\comprehensive-benchmark\\run_phase1.py\", line 129, in main\n    preflight(config_path, env)\n  File \"E:\\Coder\\LLM\\Strata\\reports\\tobeo-20261108\\comprehensive-benchmark\\run_phase1.py\", line 97, in preflight\n    raise RuntimeError(\"preflight answer, usage or engine timings failed validation\")\nRuntimeError: preflight answer, usage or engine timings failed validation\n"
+}

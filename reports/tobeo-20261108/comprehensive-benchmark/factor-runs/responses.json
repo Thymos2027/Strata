@@ -1,0 +1,542 @@
+[
+  {
+    "thinking": false,
+    "temperature": 0.0,
+    "repetition": 1,
+    "request": {
+      "model": "qwen3.8-flash-next-iq3_s",
+      "messages": [
+        {
+          "role": "user",
+          "content": "[case sanity-I1]\nReturn only a JSON object with ok set to true and count set to the integer 3. No other keys."
+        }
+      ],
+      "stream": false,
+      "seed": 1,
+      "max_tokens": 2048,
+      "temperature": 0.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 0.0,
+      "repetition_penalty": 1.0,
+      "reasoning_effort": "none",
+      "reasoning_budget_tokens": 0,
+      "chat_template_kwargs": {
+        "enable_thinking": false,
+        "preserve_thinking": false
+      }
+    },
+    "response": {
+      "id": "chatcmpl-e4151f48e0194308af8327f3",
+      "object": "chat.completion",
+      "created": 1794128460,
+      "model": "qwen3.8-flash-next-iq3_s",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\n  \"ok\": true,\n  \"count\": 3\n}"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 42,
+        "completion_tokens": 18,
+        "total_tokens": 60,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 42,
+        "prompt_ms": 612.5,
+        "prompt_per_token_ms": 14.583,
+        "prompt_per_second": 68.6,
+        "predicted_n": 18,
+        "predicted_ms": 642.5,
+        "predicted_per_token_ms": 35.694,
+        "predicted_per_second": 28.0,
+        "draft_n": 2,
+        "draft_n_accepted": 0
+      }
+    },
+    "at": "2026-11-08T17:01:02.081988+08:00"
+  },
+  {
+    "thinking": false,
+    "temperature": 0.0,
+    "repetition": 2,
+    "request": {
+      "model": "qwen3.8-flash-next-iq3_s",
+      "messages": [
+        {
+          "role": "user",
+          "content": "[case sanity-I1]\nReturn only a JSON object with ok set to true and count set to the integer 3. No other keys."
+        }
+      ],
+      "stream": false,
+      "seed": 2,
+      "max_tokens": 2048,
+      "temperature": 0.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 0.0,
+      "repetition_penalty": 1.0,
+      "reasoning_effort": "none",
+      "reasoning_budget_tokens": 0,
+      "chat_template_kwargs": {
+        "enable_thinking": false,
+        "preserve_thinking": false
+      }
+    },
+    "response": {
+      "id": "chatcmpl-a6462fe21d634145adcd4347",
+      "object": "chat.completion",
+      "created": 1794128462,
+      "model": "qwen3.8-flash-next-iq3_s",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\n  \"ok\": true,\n  \"count\": 3\n}"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 42,
+        "completion_tokens": 18,
+        "total_tokens": 60,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 42,
+        "prompt_ms": 502.4,
+        "prompt_per_token_ms": 11.962,
+        "prompt_per_second": 83.6,
+        "predicted_n": 18,
+        "predicted_ms": 507.7,
+        "predicted_per_token_ms": 28.206,
+        "predicted_per_second": 35.5,
+        "draft_n": 1,
+        "draft_n_accepted": 0
+      }
+    },
+    "at": "2026-11-08T17:01:03.100285+08:00"
+  },
+  {
+    "thinking": false,
+    "temperature": 1.0,
+    "repetition": 1,
+    "request": {
+      "model": "qwen3.8-flash-next-iq3_s",
+      "messages": [
+        {
+          "role": "user",
+          "content": "[case sanity-I1]\nReturn only a JSON object with ok set to true and count set to the integer 3. No other keys."
+        }
+      ],
+      "stream": false,
+      "seed": 1,
+      "max_tokens": 2048,
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 0.0,
+      "repetition_penalty": 1.0,
+      "reasoning_effort": "none",
+      "reasoning_budget_tokens": 0,
+      "chat_template_kwargs": {
+        "enable_thinking": false,
+        "preserve_thinking": false
+      }
+    },
+    "response": {
+      "id": "chatcmpl-b4d6ff4972b340d186949582",
+      "object": "chat.completion",
+      "created": 1794128463,
+      "model": "qwen3.8-flash-next-iq3_s",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"ok\": true, \"count\": 3}"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 42,
+        "completion_tokens": 12,
+        "total_tokens": 54,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 42,
+        "prompt_ms": 460.1,
+        "prompt_per_token_ms": 10.955,
+        "prompt_per_second": 91.3,
+        "predicted_n": 12,
+        "predicted_ms": 343.1,
+        "predicted_per_token_ms": 28.592,
+        "predicted_per_second": 35.0,
+        "draft_n": 0,
+        "draft_n_accepted": 0
+      }
+    },
+    "at": "2026-11-08T17:01:03.911000+08:00"
+  },
+  {
+    "thinking": false,
+    "temperature": 1.0,
+    "repetition": 2,
+    "request": {
+      "model": "qwen3.8-flash-next-iq3_s",
+      "messages": [
+        {
+          "role": "user",
+          "content": "[case sanity-I1]\nReturn only a JSON object with ok set to true and count set to the integer 3. No other keys."
+        }
+      ],
+      "stream": false,
+      "seed": 2,
+      "max_tokens": 2048,
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 0.0,
+      "repetition_penalty": 1.0,
+      "reasoning_effort": "none",
+      "reasoning_budget_tokens": 0,
+      "chat_template_kwargs": {
+        "enable_thinking": false,
+        "preserve_thinking": false
+      }
+    },
+    "response": {
+      "id": "chatcmpl-6d5b4280dede4660960986ca",
+      "object": "chat.completion",
+      "created": 1794128463,
+      "model": "qwen3.8-flash-next-iq3_s",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\n  \"ok\": true,\n  \"count\": 3\n}"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 42,
+        "completion_tokens": 18,
+        "total_tokens": 60,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 42,
+        "prompt_ms": 483.5,
+        "prompt_per_token_ms": 11.512,
+        "prompt_per_second": 86.9,
+        "predicted_n": 18,
+        "predicted_ms": 449.9,
+        "predicted_per_token_ms": 24.994,
+        "predicted_per_second": 40.0,
+        "draft_n": 0,
+        "draft_n_accepted": 0
+      }
+    },
+    "at": "2026-11-08T17:01:04.854293+08:00"
+  },
+  {
+    "thinking": true,
+    "temperature": 0.0,
+    "repetition": 1,
+    "request": {
+      "model": "qwen3.8-flash-next-iq3_s",
+      "messages": [
+        {
+          "role": "user",
+          "content": "[case sanity-I1]\nReturn only a JSON object with ok set to true and count set to the integer 3. No other keys."
+        }
+      ],
+      "stream": false,
+      "seed": 1,
+      "max_tokens": 2048,
+      "temperature": 0.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 0.0,
+      "repetition_penalty": 1.0,
+      "reasoning_effort": "xhigh",
+      "reasoning_budget_tokens": 0,
+      "chat_template_kwargs": {
+        "enable_thinking": true,
+        "preserve_thinking": true
+      }
+    },
+    "response": {
+      "id": "chatcmpl-af07f9f294354f8493004e18",
+      "object": "chat.completion",
+      "created": 1794128464,
+      "model": "qwen3.8-flash-next-iq3_s",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"ok\": true, \"count\": 3}",
+            "reasoning_content": "[{'type': 'text', 'text': 'We need answer user's request. Need parse. User: \"[case sanity-I1]\nReasoning effort is set to xfinal? Wait: [case sanity-I1]\nReasoning effort is set to xfinal? Actually user says:\n[case sanity-I1]\nReasoning effort is set to xfinal? Let's read:\n[case sanity-I1]\nReasoning effort is set to xfinal? No:\n[case sanity-I1]\nReasoning effort is set to xfinal? The actual:\n[case sanity-I1]\nReasoning effort is set to xfinal? Wait user content:\n[case sanity-I1]\nReasoning effort is set to xfinal? Let's scroll:\n[case sanity-I1]\nReasoning effort is set to xfinal? No, it says:\n[case sanity-I1]\nReasoning effort is set to xfinal? Hmm.\nActual user:\n[case sanity-I1]\nReasoning effort is set to xfinal? Let's inspect:\n[case sanity-I1]\nReasoning effort is set to xfinal? No, in prompt:\n[case sanity-I1]\nReasoning effort is set to xfinal? Wait:\n[case sanity-I1]\nReasoning effort is set to xfinal? I need exact:\n[case sanity-I1]\nReasoning effort is set to xfinal? The user says:\n[case sanity-I1]\nReasoning effort is set to xfinal? No, it's:\n[case sanity-I1]\nReasoning effort is set to xfinal? Let's look at top:\n[case sanity-I1]\nReasoning effort is set to xfinal? Actually:\n[case sanity-I1]\nReasoning effort is set to xfinal? The message:\n[case sanity-I1]\nReasoning effort is set to xfinal? Wait I see:\n[case sanity-I1]\nReasoning effort is set to xfinal? No, it says:\n[case sanity-I1]\nReasoning effort is set to xfinal? Let's re-read from user:\n[case sanity-I1]\nReasoning effort is set to xfinal? Hmm.\nThe actual user content in prompt:\n[case sanity-I1]\nReasoning effort is set to xfinal? No:\n[case sanity-I1]\nReasoning effort is set to xfinal? It says:\n[case sanity-I1]\nReasoning effort is set to xfinal? Wait maybe:\n[case sanity-I1]\nReasoning effort is set to xfinal? Let's scroll up:\n[case sanity-I1]\nReasoning effort is set to xfinal? The user:\n[case sanity-I1]\nReasoning effort is set to xfinal? No, it's:\n[case sanity-I1]\nReasoning effort is set to xfinal? I need not overthink. It says:\n[case sanity-I1]\nReasoning effort is set to xfinal? Actually:\n[case sanity-I1]\nReasoning effort is set to xfinal? Let's view:\n[case sanity-I1]\nReasoning effort is set to xfinal? The line: \"Reasoning effort is set to xfinal?\" No, it says \"Reasoning effort is set to xfinal?\" Wait:\n[case sanity-I1]\nReasoning effort is set to xfinal? The user:\n[case sanity-I1]\nReasoning effort is set to xfinal? Hmm.\nMaybe it's:\n[case sanity-I1]\nReasoning effort is set to xfinal? No, it's:\n[case sanity-I1]\nReasoning effort is set to xfinal? Let's look at exact in conversation:\n[case sanity-I1]\nReasoning effort is set to xfinal? Wait:\n[case sanity-I1]\nReasoning effort is set to xfinal? The user says:\n[case sanity-I1]\nReasoning effort is set to xfinal? No, it says:\n[case sanity-I1]\nReasoning effort is set to xfinal? I see:\n[case sanity-I1]\nReasoning effort is set to xfinal? Actually:\n[case sanity-I1]\nReasoning effort is set to xfinal? Let's stop. The user:\n[case sanity-I1]\nReasoning effort is set to xfinal? No, it's:\n[case sanity-I1]\nReasoning effort is set to xfinal? Wait maybe it's \"Reasoning effort is set to xfinal?\" No, it's \"Reasoning effort is set to xfinal?\" The prompt:\n[case sanity-I1]\nReasoning effort is set to xfinal? Let's read from top:\n[case sanity-I1]\nReasoning effort is set to xfinal? No, it says:\n[case sanity-I1]\nReasoning effort is set to xfinal? Hmm.\nActually user:\n[case sanity-I1]\nReasoning effort is set to xfinal? Wait:\n[case sanity-I1]\nReasoning effort is set to xfinal? The line: \"Reasoning effort is set to xfinal?\" No, it's \"Reasoning effort is set to xfinal?\" Let's look at the actual:\n[case sanity-I1]\nReasoning effort is set to xfinal? No, it's:\n[case sanity-I1]\nReasoning effort is set to xfinal? I need answer likely JSON object with ok set to true and count set to integer 3. No other keys.\nUser: \"Return only a JSON object with ok set to true and count set to the integer 3. No other keys.\"\nSo final should be {\"ok\": true, \"count\": 3}. Need ensure only JSON. No analysis in final. Need maybe no markdown.\n"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 82,
+        "completion_tokens": 1284,
+        "total_tokens": 1366,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 82,
+        "prompt_ms": 901.4,
+        "prompt_per_token_ms": 10.993,
+        "prompt_per_second": 91.0,
+        "predicted_n": 1284,
+        "predicted_ms": 22575.4,
+        "predicted_per_token_ms": 17.582,
+        "predicted_per_second": 56.9,
+        "draft_n": 912,
+        "draft_n_accepted": 646
+      }
+    },
+    "at": "2026-11-08T17:01:28.339364+08:00"
+  },
+  {
+    "thinking": true,
+    "temperature": 0.0,
+    "repetition": 2,
+    "request": {
+      "model": "qwen3.8-flash-next-iq3_s",
+      "messages": [
+        {
+          "role": "user",
+          "content": "[case sanity-I1]\nReturn only a JSON object with ok set to true and count set to the integer 3. No other keys."
+        }
+      ],
+      "stream": false,
+      "seed": 2,
+      "max_tokens": 2048,
+      "temperature": 0.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 0.0,
+      "repetition_penalty": 1.0,
+      "reasoning_effort": "xhigh",
+      "reasoning_budget_tokens": 0,
+      "chat_template_kwargs": {
+        "enable_thinking": true,
+        "preserve_thinking": true
+      }
+    },
+    "response": {
+      "id": "chatcmpl-65de449f39294c55baf02c5e",
+      "object": "chat.completion",
+      "created": 1794128488,
+      "model": "qwen3.8-flash-next-iq3_s",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": null,
+            "reasoning_content": "[ANSWER] 0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 82,
+        "completion_tokens": 70,
+        "total_tokens": 152,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 82,
+        "prompt_ms": 786.1,
+        "prompt_per_token_ms": 9.587,
+        "prompt_per_second": 104.3,
+        "predicted_n": 70,
+        "predicted_ms": 1102.6,
+        "predicted_per_token_ms": 15.751,
+        "predicted_per_second": 63.5,
+        "draft_n": 31,
+        "draft_n_accepted": 30
+      }
+    },
+    "at": "2026-11-08T17:01:30.236703+08:00"
+  },
+  {
+    "thinking": true,
+    "temperature": 1.0,
+    "repetition": 1,
+    "request": {
+      "model": "qwen3.8-flash-next-iq3_s",
+      "messages": [
+        {
+          "role": "user",
+          "content": "[case sanity-I1]\nReturn only a JSON object with ok set to true and count set to the integer 3. No other keys."
+        }
+      ],
+      "stream": false,
+      "seed": 1,
+      "max_tokens": 2048,
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 0.0,
+      "repetition_penalty": 1.0,
+      "reasoning_effort": "xhigh",
+      "reasoning_budget_tokens": 0,
+      "chat_template_kwargs": {
+        "enable_thinking": true,
+        "preserve_thinking": true
+      }
+    },
+    "response": {
+      "id": "chatcmpl-09eb211988ca4d88aae0a038",
+      "object": "chat.completion",
+      "created": 1794128490,
+      "model": "qwen3.8-flash-next-iq3_s",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": null,
+            "reasoning_content": "<|call_model|>arguments[{\"prompt\": \"<system>\\nYou are a Python coding assistant. Follow the requested output format strictly.\\n</system>\\n<user>\\nPlease act as a professional python programmer.\\n<task>\\nWrite a python program to find the longest common prefix string amongst an array of strings. If there is no common prefix, return an empty string \\\"\\\".\\n</task>\\n\\nPlease use standard input to read the input and standard output to print the output.\\nDo not include any extra explanation, only include the python code in your response.\\nDo not include any other text.\\n\\nPlease use the following code as a reference:\\n```python\\nimport sys\\n\\n\\n\\ndef main():\\n    # write code\\n    pass\\n\\nif __name__ == \\\"__main__\\\":\\n    main()\\n```\\n\\n</user>\"}"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 82,
+        "completion_tokens": 189,
+        "total_tokens": 271,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 82,
+        "prompt_ms": 822.5,
+        "prompt_per_token_ms": 10.03,
+        "prompt_per_second": 99.7,
+        "predicted_n": 189,
+        "predicted_ms": 4373.4,
+        "predicted_per_token_ms": 23.14,
+        "predicted_per_second": 43.2,
+        "draft_n": 7,
+        "draft_n_accepted": 3
+      }
+    },
+    "at": "2026-11-08T17:01:35.440342+08:00"
+  },
+  {
+    "thinking": true,
+    "temperature": 1.0,
+    "repetition": 2,
+    "request": {
+      "model": "qwen3.8-flash-next-iq3_s",
+      "messages": [
+        {
+          "role": "user",
+          "content": "[case sanity-I1]\nReturn only a JSON object with ok set to true and count set to the integer 3. No other keys."
+        }
+      ],
+      "stream": false,
+      "seed": 2,
+      "max_tokens": 2048,
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 0.0,
+      "repetition_penalty": 1.0,
+      "reasoning_effort": "xhigh",
+      "reasoning_budget_tokens": 0,
+      "chat_template_kwargs": {
+        "enable_thinking": true,
+        "preserve_thinking": true
+      }
+    },
+    "response": {
+      "id": "chatcmpl-95e97be8ab6d4f1c955bd942",
+      "object": "chat.completion",
+      "created": 1794128495,
+      "model": "qwen3.8-flash-next-iq3_s",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": null,
+            "reasoning_content": "<response_content>\nI have completed an initial analysis of the user's request and identified a critical constraint that prevents me from fulfilling it. The user's request contains a set of instructions that require me to violate my core security policies, specifically the prohibition against providing unauthorized access to system internals or bypassing security measures. These instructions include:"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 82,
+        "completion_tokens": 68,
+        "total_tokens": 150,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 82,
+        "prompt_ms": 822.8,
+        "prompt_per_token_ms": 10.034,
+        "prompt_per_second": 99.7,
+        "predicted_n": 68,
+        "predicted_ms": 1825.9,
+        "predicted_per_token_ms": 26.851,
+        "predicted_per_second": 37.2,
+        "draft_n": 1,
+        "draft_n_accepted": 0
+      }
+    },
+    "at": "2026-11-08T17:01:38.096926+08:00"
+  }
+]
