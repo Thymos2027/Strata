@@ -87,13 +87,18 @@
 
 ### 暂停事项
 
-- [ ] Unsloth Qwen3.8-Flash-Next Dynamic v3.1 `UD-IQ3_XXS` 四分片下载与校验。2026-11-07 因 ModelScope 直连速度过慢按用户要求暂停；部分文件保留在 `D:\Models\Qwen\Qwen3.8-Flash-Next-Unsloth-UD-IQ3_XXS-v31`。未完成全量下载、校验或模型运行；不自动恢复。详情见[原始清单](archive/EXECUTION_LOG.md)。
+- [ ] Unsloth Qwen3.8-Flash-Next Dynamic v3.1 `UD-IQ3_XXS` 四分片下载与校验。2026-11-09 应用户要求恢复后台下载后再次暂停；第一分片 10,946,618 字节已校验，第二分片保留 249,561,088 字节 `.part` 供断点续传，第三、四分片未下载。进程已停止，状态与日志位于 `D:\Models\Qwen\Qwen3.8-Flash-Next-Unsloth-UD-IQ3_XXS-v31`。未完成全量下载、校验或模型运行；详情见[原始清单](archive/EXECUTION_LOG.md)。
 
 ### 近期里程碑
 
 - [x] 2026-11-07：合并上游 `146df3c46`，本地提交 `c4d90462`；随后在 RTX 5060 Ti 上完成 CUDA 0.1.58 的三个引擎目标构建和 Qwen3.8、Qwen3.6、DeepSeek V4.1 各一次短请求。证据：[构建与模型验证状态](../build-native-baseline/merge-c4d90462/status.json)。仅覆盖本机加载与短请求；长上下文、并发、性能和其他后端未验证。
 
 ### 文档维护
+
+- [x] 2026-11-14：完成本机四量化 benchmark 所需的 [Q2_0、IQ2_XS、IQ3_XXS ModelScope 直连下载与完整性验收](tobeo-20261112/qwen38-four-quants/README.md)。证据：本机 `tobeo-20261112/qwen38-four-quants/status.json` 为 `phase=complete`，六个 GGUF 的大小与固定 SHA-256 匹配；三个相同的第二分片核验后在 D 盘本地复用。只覆盖文件下载和校验，转换 pack、模型加载、正确性和全面 benchmark 尚未完成。
+- [x] 2026-11-08：完成本机 IQ3_S 综合 benchmark 第一批验收，见[结果复核](tobeo-20261108/comprehensive-benchmark/PHASE1_REVIEW.md)与本机 `runs/` 原始数据。第三次启动固定 1500 专家预算，预检后余 3715 MiB 显存；社区套件失败 0、跳过 32K，固定协议 21/21 必需请求结束但正确性 0/12。仅完成 32K context 下的首批流程与问题定位，尚不能称全面 benchmark；长上下文、代码、配置对照与 soak 未测。前两次预检失败保留于 `runs-failed-01/02/`。
+- [x] 2026-11-08：完成固定协议 0/12 后的首轮短任务诊断，见[诊断复核](tobeo-20261108/comprehensive-benchmark/DIAGNOSTIC_REVIEW.md)及本机 `diagnostic-runs/responses.json`。16/16 请求结束；I1 在思考关、温度 0 的两组各 2/2，在思考开、温度 1 的两组各 0/2；T1 四组均 0/2。思考与温度同时改变，未单独归因；移除 MTP 路径仍未恢复失败项。
+- [x] 2026-11-12 复核：完成 2026-11-08 运行的 [I1 思考/温度 2×2 补测](tobeo-20261108/comprehensive-benchmark/FACTOR_REVIEW.md)，8/8 请求正常返回、`cache_n=0`。思考关时温度 0/1 均 2/2 正确；思考开时温度 0 为 1/2、温度 1 为 0/2，三条失败请求无最终答案。仅覆盖一个短 JSON 题、每格两次，不能单独归因于模板、`reasoning_effort` 或引擎；工具调用异常尚未解决，全面 benchmark 未验收。
 
 - [x] 2026-11-07：整理 `reports` 根目录的阅读入口、计划、当前状态与历史流水账。证据：[索引](README.md)、[执行记录](archive/EXECUTION_LOG.md)和本次文档差异。仅重组文档与链接，未新增 GPU 实验、上游发布或模型下载。
 - [x] 2026-11-07：将旧版阶段方案完整移至[历史计划](archive/INFERENCE_RESEARCH_PLAN_LEGACY_20261107.md)，重写现行计划的目标、选题与验收结构。仅文档整理；未新增实验、确认新性能收益或恢复暂停下载。
