@@ -1,0 +1,5 @@
+{
+  "returncode": 1,
+  "stdout": "  32k depth  10%: missed  (31,634 prompt tokens, 24 s)  answer: \"d\\n  x-pressure拉  -wave-book book书/MicroadRbook'\\n hearing blockeru books you’（-ro\"\n",
+  "stderr": "Traceback (most recent call last):\n  File \"E:\\Coder\\LLM\\Strata\\tools\\needle_bench.py\", line 118, in <module>\n    sys.exit(main())\n             ^^^^^^\n  File \"E:\\Coder\\LLM\\Strata\\tools\\needle_bench.py\", line 106, in main\n    print(f\"{L:>5} depth {d:>3}%: {'FOUND' if ok else 'missed'}  ({n:,} prompt tokens, {secs:.0f} s)\"\nUnicodeEncodeError: 'gbk' codec can't encode character '\\ufffd' in position 134: illegal multibyte sequence\n"
+}

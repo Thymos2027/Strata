@@ -1,0 +1,5 @@
+{
+  "returncode": 1,
+  "stdout": " 256k depth  10%: missed  (249,191 prompt tokens, 206 s)  answer: 'The specific term used in the provided text is **\"the 10-4 rule\"**.'\n 256k depth  50%: missed  (249,191 prompt tokens, 211 s)  answer: 'in the form of a question, and even just the plain text will be accepted. This s'\n 256k depth  90%: missed  (249,192 prompt tokens, 212 s)  answer: '</b> the **initialization** of a **variable** in C++ can be done in several ways'\n0 of 3 found\n",
+  "stderr": ""
+}

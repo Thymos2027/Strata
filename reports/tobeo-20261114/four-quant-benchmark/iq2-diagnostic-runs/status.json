@@ -1,0 +1,29 @@
+{
+  "phase": "finished",
+  "at": "2026-11-14T20:48:07.404728+08:00",
+  "completed": [
+    {
+      "condition": "mtp-path-off",
+      "environment_changes": {},
+      "arithmetic_ok": false,
+      "instruction_ok": false
+    },
+    {
+      "condition": "mtp-path-off-route0",
+      "environment_changes": {
+        "STRATA_ROUTE_TAIL_SKIP": "0"
+      },
+      "arithmetic_ok": false,
+      "instruction_ok": false
+    },
+    {
+      "condition": "mtp-path-off-route0-cpu0",
+      "environment_changes": {
+        "STRATA_ROUTE_TAIL_SKIP": "0",
+        "STRATA_PREFILL_CPU_SHARE": "0"
+      },
+      "arithmetic_ok": false,
+      "instruction_ok": false
+    }
+  ]
+}

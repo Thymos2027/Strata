@@ -1,0 +1,28 @@
+{
+  "run_id": "20261115-110945",
+  "quants": [
+    "Q2_0",
+    "IQ2_XS",
+    "IQ3_XXS",
+    "IQ3_S"
+  ],
+  "sizes": [
+    128,
+    512,
+    1024,
+    4096,
+    32768,
+    64000,
+    127999,
+    260000
+  ],
+  "repeats": 3,
+  "output_cap": 256,
+  "context": [
+    131072,
+    262144
+  ],
+  "port": 18196,
+  "engine": "E:\\Coder\\LLM\\Strata\\build-native-baseline\\build-main-c4d90462-cuda132-sm120\\strata.exe",
+  "note": "quality failures recorded, not used as a speed validity gate"
+}

@@ -1,0 +1,6 @@
+{"at": "2026-11-15T11:10:42.422869+08:00", "label": "128-1", "warning": "actual prompt 118 differs from target 128"}
+{"at": "2026-11-15T11:10:46.240168+08:00", "label": "128-2", "warning": "actual prompt 118 differs from target 128"}
+{"at": "2026-11-15T11:10:49.137915+08:00", "label": "128-3", "warning": "actual prompt 118 differs from target 128"}
+{"at": "2026-11-15T11:10:53.382854+08:00", "label": "512-1", "warning": "actual prompt 490 differs from target 512"}
+{"at": "2026-11-15T11:10:56.844632+08:00", "label": "512-2", "warning": "actual prompt 490 differs from target 512"}
+{"at": "2026-11-15T11:11:00.390606+08:00", "label": "512-3", "warning": "actual prompt 490 differs from target 512"}

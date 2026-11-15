@@ -1,0 +1,18 @@
+{
+  "health": {
+    "status": "ok",
+    "max_context": 131072,
+    "model": "qwen3.8-flash-next-iq3_xxs",
+    "images": false,
+    "api_key": false,
+    "image_generation": false,
+    "loaded": true,
+    "service": "strata"
+  },
+  "gpu_used_free_mib": "11079, 4974",
+  "ram_available_gib": 36.52,
+  "actual_expert_slots": 1980,
+  "server_pid": 23444,
+  "config": "E:\\Coder\\LLM\\Strata\\reports\\tobeo-20261114\\four-quant-benchmark\\comprehensive-runs\\IQ3_XXS\\main-128k.config.json",
+  "at": "2026-11-15T12:24:18.379551+08:00"
+}

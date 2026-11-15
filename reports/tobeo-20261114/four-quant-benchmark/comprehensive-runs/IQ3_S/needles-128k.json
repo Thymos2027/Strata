@@ -1,0 +1,56 @@
+[
+ {
+  "length": "32k",
+  "depth": 10,
+  "prompt_tokens": 31634,
+  "seconds": 25.5,
+  "found": false,
+  "word": "meadow-copper-504",
+  "answer": "</think>\n\n```\n# 2026-05-27"
+ },
+ {
+  "length": "32k",
+  "depth": 50,
+  "prompt_tokens": 31634,
+  "seconds": 25.8,
+  "found": false,
+  "word": "falcon-quartz-940",
+  "answer": "```\ndef longestCommonSubsequence(text1: str, text2: str) -> int:\n    m, n = len(text1), len(text2)\n    dp = [[0"
+ },
+ {
+  "length": "32k",
+  "depth": 90,
+  "prompt_tokens": 31635,
+  "seconds": 25.2,
+  "found": false,
+  "word": "willow-cobalt-696",
+  "answer": "### Steps to Solve the Problem"
+ },
+ {
+  "length": "128k",
+  "depth": 10,
+  "prompt_tokens": 123292,
+  "seconds": 93.6,
+  "found": false,
+  "word": "falcon-saffron-138",
+  "answer": "[ERROR] : [Error] with real exit = 0\n.015625,0.078125"
+ },
+ {
+  "length": "128k",
+  "depth": 50,
+  "prompt_tokens": 123290,
+  "seconds": 93.3,
+  "found": false,
+  "word": "quartz-tundra-528",
+  "answer": "<|endofprompt|>\nThe following is a list of all the names and email addresses that are mentioned in the text."
+ },
+ {
+  "length": "128k",
+  "depth": 90,
+  "prompt_tokens": 123290,
+  "seconds": 93.5,
+  "found": false,
+  "word": "quartz-glacier-192",
+  "answer": "# **SUN**\n\nThe word is **\"SUN\"**.\n\nNow, let's decode the cipher:\n- The first letter of each line spells out a message.\n- Each line"
+ }
+]

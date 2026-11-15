@@ -1,0 +1,125 @@
+{
+  "quant": "Q2_0",
+  "health": {
+    "status": "ok",
+    "max_context": 32768,
+    "model": "qwen3.8-flash-next-q2_0",
+    "images": false,
+    "api_key": false,
+    "image_generation": false,
+    "loaded": true,
+    "service": "strata"
+  },
+  "arithmetic": {
+    "request": {
+      "model": "qwen3.8-flash-next-q2_0",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Return only the result of 17 times 19."
+        }
+      ],
+      "stream": false,
+      "temperature": 0,
+      "max_tokens": 96,
+      "reasoning_effort": "none",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    "response": {
+      "id": "chatcmpl-a37bf575dd5c46f58591a78f",
+      "object": "chat.completion",
+      "created": 1794659935,
+      "model": "qwen3.8-flash-next-q2_0",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "323"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 25,
+        "completion_tokens": 4,
+        "total_tokens": 29,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 25,
+        "prompt_ms": 304.6,
+        "prompt_per_token_ms": 12.184,
+        "prompt_per_second": 82.1,
+        "predicted_n": 4,
+        "predicted_ms": 168.3,
+        "predicted_per_token_ms": 42.075,
+        "predicted_per_second": 23.8,
+        "draft_n": 6,
+        "draft_n_accepted": 4
+      }
+    }
+  },
+  "instruction": {
+    "request": {
+      "model": "qwen3.8-flash-next-q2_0",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Return only a JSON object with ok set to true and count set to the integer 3. No other keys."
+        }
+      ],
+      "stream": false,
+      "temperature": 0,
+      "max_tokens": 96,
+      "reasoning_effort": "none",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    "response": {
+      "id": "chatcmpl-1c8907b49f7e4f489c6a2d55",
+      "object": "chat.completion",
+      "created": 1794659935,
+      "model": "qwen3.8-flash-next-q2_0",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"ok\": true, \"count\": 3}"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 35,
+        "completion_tokens": 12,
+        "total_tokens": 47,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 35,
+        "prompt_ms": 418.7,
+        "prompt_per_token_ms": 11.963,
+        "prompt_per_second": 83.6,
+        "predicted_n": 12,
+        "predicted_ms": 218.1,
+        "predicted_per_token_ms": 18.175,
+        "predicted_per_second": 55.0,
+        "draft_n": 9,
+        "draft_n_accepted": 9
+      }
+    }
+  },
+  "gpu_used_free_mib": "9299, 6754",
+  "actual_expert_slots": 1500
+}

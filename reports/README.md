@@ -4,6 +4,8 @@
 
 ## 现在从哪里看
 
+最新阶段归档（2026-11-16）：[本机四量化 benchmark](tobeo-20261114/four-quant-benchmark/README.md)。主矩阵和检索补测已完成，质量失败与未测范围已列明；本轮阶段性收尾，全面 benchmark 尚未验收。
+
 1. [研究总体状态](RESEARCH_STATUS.md)：已完成的成果、目前尚未证明的结论及后续实验的进入条件。
 2. [研究方法与验收要求](INFERENCE_RESEARCH_PLAN.md)：当前主线、下一轮实验门槛与收尾清单；旧版阶段方案已归档。
 3. [执行记录与原始清单](archive/EXECUTION_LOG.md)：逐次勾选、失败、未完成项及证据链接。历史条目的“下一步”不自动成为当前任务。

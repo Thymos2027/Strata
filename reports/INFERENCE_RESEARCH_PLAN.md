@@ -95,6 +95,10 @@
 
 ### 文档维护
 
+- [x] 2026-11-16：完成四量化 benchmark 的[阶段性收尾与 Git 证据筛选](tobeo-20261114/four-quant-benchmark/README.md)。依据 11 月 15 日已结束的主矩阵和 needle 补测，冻结已测、失败及未测范围；保留报告、脚本、逐次结果和主要配置，辅助运行产物仅留本机。本次仅整理文档与忽略规则，未新增实验，未完成下方全面 benchmark 验收。
+- [ ] 四量化全面 benchmark 尚未验收。2026-11-15 的[复核](tobeo-20261114/four-quant-benchmark/COMPREHENSIVE_REVIEW.md)与 needle 补测已覆盖 32K、128K、约 249K 检索；但主速度请求输出长度不一致，标准草案报告均 nonconforming。HumanEval 正式判分、独立工具调用、取消/超上下文恢复和多 slot 并发未测。IQ2_XS、IQ3_XXS 有持续的质量失败；IQ3_S 的长检索与思考模式仍失败。这些缺口须补测或明确收口，不能把本轮标为同参考报告覆盖的完整结果。
+- [x] 2026-11-15：完成四量化[needle 缺口补测与复核](tobeo-20261114/four-quant-benchmark/COMPREHENSIVE_REVIEW.md#2026-11-15-needle-补测验收)。证据：[独立状态](tobeo-20261114/four-quant-benchmark/needle-followup-runs/status.json)为 `finished`，18/18 条计划请求返回；Q2_0 约 249K 深度三题 3/3，IQ2_XS、IQ3_XXS、IQ3_S 各 0/3；IQ3_XXS 32K/128K 六题 0/6。仅完成这些检索项，其他 benchmark 缺口保留未完成。
+- [x] 2026-11-15：完成本机四量化[首轮综合矩阵运行与结果复核](tobeo-20261114/four-quant-benchmark/COMPREHENSIVE_REVIEW.md)。证据：[状态](tobeo-20261114/four-quant-benchmark/comprehensive-runs/status.json)为 `finished`，Q2_0、IQ2_XS、IQ3_XXS、IQ3_S 各有 24/24 条速度请求及独立正确性数据；IQ3_S 完成 1 小时、369 条混合请求 soak。只标记已运行并复核的范围，不把质量失败、非合规草案或未执行项目算作通过。
 - [x] 2026-11-14：完成本机四量化 benchmark 所需的 [Q2_0、IQ2_XS、IQ3_XXS ModelScope 直连下载与完整性验收](tobeo-20261112/qwen38-four-quants/README.md)。证据：本机 `tobeo-20261112/qwen38-four-quants/status.json` 为 `phase=complete`，六个 GGUF 的大小与固定 SHA-256 匹配；三个相同的第二分片核验后在 D 盘本地复用。只覆盖文件下载和校验，转换 pack、模型加载、正确性和全面 benchmark 尚未完成。
 - [x] 2026-11-08：完成本机 IQ3_S 综合 benchmark 第一批验收，见[结果复核](tobeo-20261108/comprehensive-benchmark/PHASE1_REVIEW.md)与本机 `runs/` 原始数据。第三次启动固定 1500 专家预算，预检后余 3715 MiB 显存；社区套件失败 0、跳过 32K，固定协议 21/21 必需请求结束但正确性 0/12。仅完成 32K context 下的首批流程与问题定位，尚不能称全面 benchmark；长上下文、代码、配置对照与 soak 未测。前两次预检失败保留于 `runs-failed-01/02/`。
 - [x] 2026-11-08：完成固定协议 0/12 后的首轮短任务诊断，见[诊断复核](tobeo-20261108/comprehensive-benchmark/DIAGNOSTIC_REVIEW.md)及本机 `diagnostic-runs/responses.json`。16/16 请求结束；I1 在思考关、温度 0 的两组各 2/2，在思考开、温度 1 的两组各 0/2；T1 四组均 0/2。思考与温度同时改变，未单独归因；移除 MTP 路径仍未恢复失败项。

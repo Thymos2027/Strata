@@ -1,0 +1,5 @@
+{
+  "returncode": 1,
+  "stdout": "  32k depth  10%: missed  (31,634 prompt tokens, 25 s)  answer: '</think>\\n\\n```\\n# 2026-05-27'\n  32k depth  50%: missed  (31,634 prompt tokens, 26 s)  answer: '```\\ndef longestCommonSubsequence(text1: str, text2: str) -> int:\\n    m, n = len('\n  32k depth  90%: missed  (31,635 prompt tokens, 25 s)  answer: '### Steps to Solve the Problem'\n 128k depth  10%: missed  (123,292 prompt tokens, 94 s)  answer: '[ERROR] : [Error] with real exit = 0\\n.015625,0.078125'\n 128k depth  50%: missed  (123,290 prompt tokens, 93 s)  answer: '<|endofprompt|>\\nThe following is a list of all the names and email addresses tha'\n 128k depth  90%: missed  (123,290 prompt tokens, 94 s)  answer: '# **SUN**\\n\\nThe word is **\"SUN\"**.\\n\\nNow, let\\'s decode the cipher:\\n- The first let'\n0 of 6 found\n",
+  "stderr": ""
+}

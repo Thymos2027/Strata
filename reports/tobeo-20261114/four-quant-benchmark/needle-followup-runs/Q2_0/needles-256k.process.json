@@ -1,0 +1,5 @@
+{
+  "returncode": 0,
+  "stdout": " 256k depth  10%: FOUND  (249,191 prompt tokens, 214 s)\n 256k depth  50%: FOUND  (249,191 prompt tokens, 213 s)\n 256k depth  90%: FOUND  (249,192 prompt tokens, 213 s)\n3 of 3 found\n",
+  "stderr": ""
+}

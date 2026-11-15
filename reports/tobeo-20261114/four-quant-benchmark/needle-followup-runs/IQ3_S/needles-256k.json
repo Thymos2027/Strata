@@ -1,0 +1,29 @@
+[
+ {
+  "length": "256k",
+  "depth": 10,
+  "prompt_tokens": 249191,
+  "seconds": 205.5,
+  "found": false,
+  "word": "meadow-copper-504",
+  "answer": "The specific term used in the provided text is **\"the 10-4 rule\"**."
+ },
+ {
+  "length": "256k",
+  "depth": 50,
+  "prompt_tokens": 249191,
+  "seconds": 210.7,
+  "found": false,
+  "word": "falcon-quartz-940",
+  "answer": "in the form of a question, and even just the plain text will be accepted. This should help to give some confidence that you will be able to answer questions like this in the future."
+ },
+ {
+  "length": "256k",
+  "depth": 90,
+  "prompt_tokens": 249192,
+  "seconds": 212.0,
+  "found": false,
+  "word": "willow-cobalt-696",
+  "answer": "</b> the **initialization** of a **variable** in C++ can be done in several ways, including direct initialization and copy initialization."
+ }
+]

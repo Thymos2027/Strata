@@ -1,0 +1,125 @@
+{
+  "quant": "IQ2_XS",
+  "health": {
+    "status": "ok",
+    "max_context": 32768,
+    "model": "qwen3.8-flash-next-iq2_xs",
+    "images": false,
+    "api_key": false,
+    "image_generation": false,
+    "loaded": true,
+    "service": "strata"
+  },
+  "arithmetic": {
+    "request": {
+      "model": "qwen3.8-flash-next-iq2_xs",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Return only the result of 17 times 19."
+        }
+      ],
+      "stream": false,
+      "temperature": 0,
+      "max_tokens": 96,
+      "reasoning_effort": "none",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    "response": {
+      "id": "chatcmpl-d1b6488e6f8340b1bae48b7a",
+      "object": "chat.completion",
+      "created": 1794659981,
+      "model": "qwen3.8-flash-next-iq2_xs",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": ", or oranimationdee of：sike cont hier tata threezé了,like or子的hen，, directht上ante直接与teen ： grade hundredteenth waterte十七.deepcopythreewater重现time-everARDSyczy reconrateante độ eventhdcustomizecmbikechen ante スポンサーサイト扬扬 cases god ospakerante心灵ike ardbeanorne起义zh结构与ikeantehtiketenike simpleanime cont碑扬扬.esdeehtanineht Puzzikel,ht我是APSteenht.springbootht"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 25,
+        "completion_tokens": 96,
+        "total_tokens": 121,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 25,
+        "prompt_ms": 276.3,
+        "prompt_per_token_ms": 11.052,
+        "prompt_per_second": 90.5,
+        "predicted_n": 96,
+        "predicted_ms": 2313.3,
+        "predicted_per_token_ms": 24.097,
+        "predicted_per_second": 41.5,
+        "draft_n": 65,
+        "draft_n_accepted": 0
+      }
+    }
+  },
+  "instruction": {
+    "request": {
+      "model": "qwen3.8-flash-next-iq2_xs",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Return only a JSON object with ok set to true and count set to the integer 3. No other keys."
+        }
+      ],
+      "stream": false,
+      "temperature": 0,
+      "max_tokens": 96,
+      "reasoning_effort": "none",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    "response": {
+      "id": "chatcmpl-3795552e074c4fc09e5ad40b",
+      "object": "chat.completion",
+      "created": 1794659984,
+      "model": "qwen3.8-flash-next-iq2_xs",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "sike., or,,vin:ht k conttimehtikebeanikeikeante eighteenanan of, or,,ike,ike Ceremonyīrobiht时候ToStrhttenalityANIrl扬扬tsikeürtdiketptime observation此类s reconhduffer直接与tezdd hierdefs十七s or ：hamte题dddd eightdeeheader祉 time -tedteen邸compathdr.., academyzh十六 cont of,, k ganip watergradeananastle"
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 35,
+        "completion_tokens": 96,
+        "total_tokens": 131,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 35,
+        "prompt_ms": 251.4,
+        "prompt_per_token_ms": 7.183,
+        "prompt_per_second": 139.2,
+        "predicted_n": 96,
+        "predicted_ms": 1921.0,
+        "predicted_per_token_ms": 20.01,
+        "predicted_per_second": 50.0,
+        "draft_n": 41,
+        "draft_n_accepted": 0
+      }
+    }
+  },
+  "gpu_used_free_mib": "9429, 6624",
+  "actual_expert_slots": 1558
+}

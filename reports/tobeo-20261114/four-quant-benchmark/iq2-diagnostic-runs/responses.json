@@ -1,0 +1,361 @@
+[
+  {
+    "condition": "mtp-path-off",
+    "environment_changes": {},
+    "answers": [
+      {
+        "request": {
+          "model": "qwen3.8-flash-next-iq2_xs",
+          "messages": [
+            {
+              "role": "user",
+              "content": "Return only the result of 17 times 19."
+            }
+          ],
+          "stream": false,
+          "temperature": 0,
+          "max_tokens": 96,
+          "reasoning_effort": "none",
+          "chat_template_kwargs": {
+            "enable_thinking": false
+          }
+        },
+        "response": {
+          "id": "chatcmpl-eb800f114d4c440da8496688",
+          "object": "chat.completion",
+          "created": 1794660380,
+          "model": "qwen3.8-flash-next-iq2_xs",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "irgoii inversro,, tre, notioo cona, even so, with cal oray calis cent, and f gis cal or,,, so,,a,. by,,. by,. defopet, even, not, so, not so, so so t o,) )& ,1,. so,), so,er,, eted, may,. and,, like,,, cal"
+              },
+              "finish_reason": "length"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 25,
+            "completion_tokens": 96,
+            "total_tokens": 121,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 25,
+            "prompt_ms": 347.6,
+            "prompt_per_token_ms": 13.904,
+            "prompt_per_second": 71.9,
+            "predicted_n": 96,
+            "predicted_ms": 2043.5,
+            "predicted_per_token_ms": 21.286,
+            "predicted_per_second": 47.0,
+            "draft_n": 5,
+            "draft_n_accepted": 1
+          }
+        }
+      },
+      {
+        "request": {
+          "model": "qwen3.8-flash-next-iq2_xs",
+          "messages": [
+            {
+              "role": "user",
+              "content": "Return only a JSON object with ok set to true and count set to the integer 3. No other keys."
+            }
+          ],
+          "stream": false,
+          "temperature": 0,
+          "max_tokens": 96,
+          "reasoning_effort": "none",
+          "chat_template_kwargs": {
+            "enable_thinking": false
+          }
+        },
+        "response": {
+          "id": "chatcmpl-64d698852748481ead13bd05",
+          "object": "chat.completion",
+          "created": 1794660382,
+          "model": "qwen3.8-flash-next-iq2_xs",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "ed&, speak, fake in,ero-fo talk,\n*, improvement and ...u like even goodelting, not invers &’ interval improved {, ...) oA, ) & , & ) … t mont A, ) ; �tf —— so,| \\\\’o \\\\*)__, aing {}) import, calcent,us mal- ent fio \\\\& �er ≈ mont :*, \\\\’ &: even even def & & equ�1"
+              },
+              "finish_reason": "length"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 35,
+            "completion_tokens": 96,
+            "total_tokens": 131,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 35,
+            "prompt_ms": 365.2,
+            "prompt_per_token_ms": 10.434,
+            "prompt_per_second": 95.8,
+            "predicted_n": 96,
+            "predicted_ms": 1998.1,
+            "predicted_per_token_ms": 20.814,
+            "predicted_per_second": 48.0,
+            "draft_n": 0,
+            "draft_n_accepted": 0
+          }
+        }
+      }
+    ],
+    "arithmetic_ok": false,
+    "instruction_ok": false
+  },
+  {
+    "condition": "mtp-path-off-route0",
+    "environment_changes": {
+      "STRATA_ROUTE_TAIL_SKIP": "0"
+    },
+    "answers": [
+      {
+        "request": {
+          "model": "qwen3.8-flash-next-iq2_xs",
+          "messages": [
+            {
+              "role": "user",
+              "content": "Return only the result of 17 times 19."
+            }
+          ],
+          "stream": false,
+          "temperature": 0,
+          "max_tokens": 96,
+          "reasoning_effort": "none",
+          "chat_template_kwargs": {
+            "enable_thinking": false
+          }
+        },
+        "response": {
+          "id": "chatcmpl-659d693a3ab642cea6667a1a",
+          "object": "chat.completion",
+          "created": 1794660437,
+          "model": "qwen3.8-flash-next-iq2_xs",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": null
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 25,
+            "completion_tokens": 1,
+            "total_tokens": 26,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 25,
+            "prompt_ms": 473.9,
+            "prompt_per_token_ms": 18.956,
+            "prompt_per_second": 52.8,
+            "predicted_n": 1,
+            "predicted_ms": 61.8,
+            "predicted_per_token_ms": 61.8,
+            "predicted_per_second": 16.2,
+            "draft_n": 0,
+            "draft_n_accepted": 0
+          }
+        }
+      },
+      {
+        "request": {
+          "model": "qwen3.8-flash-next-iq2_xs",
+          "messages": [
+            {
+              "role": "user",
+              "content": "Return only a JSON object with ok set to true and count set to the integer 3. No other keys."
+            }
+          ],
+          "stream": false,
+          "temperature": 0,
+          "max_tokens": 96,
+          "reasoning_effort": "none",
+          "chat_template_kwargs": {
+            "enable_thinking": false
+          }
+        },
+        "response": {
+          "id": "chatcmpl-fa2db16d88a34f2f9186da59",
+          "object": "chat.completion",
+          "created": 1794660437,
+          "model": "qwen3.8-flash-next-iq2_xs",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": null
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 35,
+            "completion_tokens": 1,
+            "total_tokens": 36,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 35,
+            "prompt_ms": 655.3,
+            "prompt_per_token_ms": 18.723,
+            "prompt_per_second": 53.4,
+            "predicted_n": 1,
+            "predicted_ms": 33.2,
+            "predicted_per_token_ms": 33.2,
+            "predicted_per_second": 30.1,
+            "draft_n": 0,
+            "draft_n_accepted": 0
+          }
+        }
+      }
+    ],
+    "arithmetic_ok": false,
+    "instruction_ok": false
+  },
+  {
+    "condition": "mtp-path-off-route0-cpu0",
+    "environment_changes": {
+      "STRATA_ROUTE_TAIL_SKIP": "0",
+      "STRATA_PREFILL_CPU_SHARE": "0"
+    },
+    "answers": [
+      {
+        "request": {
+          "model": "qwen3.8-flash-next-iq2_xs",
+          "messages": [
+            {
+              "role": "user",
+              "content": "Return only the result of 17 times 19."
+            }
+          ],
+          "stream": false,
+          "temperature": 0,
+          "max_tokens": 96,
+          "reasoning_effort": "none",
+          "chat_template_kwargs": {
+            "enable_thinking": false
+          }
+        },
+        "response": {
+          "id": "chatcmpl-8c6fa590f60d42e5821ec72a",
+          "object": "chat.completion",
+          "created": 1794660481,
+          "model": "qwen3.8-flash-next-iq2_xs",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "，绿色B绿）。9996667_routes锅 chain红色mails_rl又称DateStringemain、09996696661666676666捐6 redes开途径)serv？varyipot, _A甲同质_mockodcastietBob)。allerote chains)-今天就 desk信bliż可信!--rede，Routing系统Bengarot balk；e bike安纷纷.art6_bd.j,600enet6."
+              },
+              "finish_reason": "length"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 25,
+            "completion_tokens": 96,
+            "total_tokens": 121,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 25,
+            "prompt_ms": 393.0,
+            "prompt_per_token_ms": 15.72,
+            "prompt_per_second": 63.6,
+            "predicted_n": 96,
+            "predicted_ms": 2743.4,
+            "predicted_per_token_ms": 28.577,
+            "predicted_per_second": 35.0,
+            "draft_n": 12,
+            "draft_n_accepted": 2
+          }
+        }
+      },
+      {
+        "request": {
+          "model": "qwen3.8-flash-next-iq2_xs",
+          "messages": [
+            {
+              "role": "user",
+              "content": "Return only a JSON object with ok set to true and count set to the integer 3. No other keys."
+            }
+          ],
+          "stream": false,
+          "temperature": 0,
+          "max_tokens": 96,
+          "reasoning_effort": "none",
+          "chat_template_kwargs": {
+            "enable_thinking": false
+          }
+        },
+        "response": {
+          "id": "chatcmpl-fe1d559f10f540bdb6b2a82e",
+          "object": "chat.completion",
+          "created": 1794660484,
+          "model": "qwen3.8-flash-next-iq2_xs",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "信赖ert arty Mala,7主 deptrotn开）。直接或Bob，恶化environRot让我ipot开车tien1信 gross深红色vary）为...这天instanc Dee9 Bec茉莉enetmalvil不开  九_redis枣右侧一起bourCCA新 chainrot1C不吃绿色者的存活 redhead直接或马来ротadena.--pus差异性whose_rotDateString_dicts学生 Avantagesarth甲ertlifexplo balk_bcrotsrech恶individ；主单子：去开ipotipotRotsel红色Bob红光"
+              },
+              "finish_reason": "length"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 35,
+            "completion_tokens": 96,
+            "total_tokens": 131,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 35,
+            "prompt_ms": 474.9,
+            "prompt_per_token_ms": 13.569,
+            "prompt_per_second": 73.7,
+            "predicted_n": 96,
+            "predicted_ms": 2031.8,
+            "predicted_per_token_ms": 21.165,
+            "predicted_per_second": 47.2,
+            "draft_n": 0,
+            "draft_n_accepted": 0
+          }
+        }
+      }
+    ],
+    "arithmetic_ok": false,
+    "instruction_ok": false
+  }
+]

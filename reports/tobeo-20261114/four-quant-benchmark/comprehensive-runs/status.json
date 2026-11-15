@@ -1,0 +1,70 @@
+{
+  "phase": "finished",
+  "at": "2026-11-15T14:36:12.036821+08:00",
+  "run_id": "20261115-110945",
+  "pid": 45176,
+  "counts": {
+    "Q2_0": {
+      "warmup": 1,
+      "calibration": 4,
+      "speed": 24,
+      "notes": 6,
+      "quality": 18,
+      "quality-scores": 6,
+      "language": 6,
+      "concurrency": 3,
+      "mtp-off": 3,
+      "cache-on": 6,
+      "cpu-share-off": 3,
+      "bridge": 1,
+      "failures": 1
+    },
+    "IQ2_XS": {
+      "warmup": 1,
+      "calibration": 4,
+      "speed": 24,
+      "notes": 6,
+      "quality": 18,
+      "quality-scores": 6,
+      "language": 6,
+      "failures": 2,
+      "concurrency": 3,
+      "mtp-off": 3,
+      "cache-on": 6,
+      "cpu-share-off": 3,
+      "bridge": 1
+    },
+    "IQ3_XXS": {
+      "warmup": 1,
+      "calibration": 4,
+      "speed": 24,
+      "notes": 6,
+      "quality": 18,
+      "quality-scores": 6,
+      "language": 6,
+      "failures": 2,
+      "concurrency": 3,
+      "mtp-off": 3,
+      "cache-on": 6,
+      "cpu-share-off": 3,
+      "bridge": 1
+    },
+    "IQ3_S": {
+      "warmup": 1,
+      "calibration": 4,
+      "speed": 24,
+      "notes": 6,
+      "quality": 18,
+      "quality-scores": 6,
+      "language": 6,
+      "failures": 2,
+      "concurrency": 3,
+      "soak": 369,
+      "mtp-off": 3,
+      "cache-on": 6,
+      "cpu-share-off": 3,
+      "bridge": 1
+    }
+  },
+  "note": "Review request counts, failures, correctness, and protocol conformance before reporting results"
+}

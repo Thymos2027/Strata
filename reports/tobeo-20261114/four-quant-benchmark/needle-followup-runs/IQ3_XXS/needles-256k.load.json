@@ -1,0 +1,18 @@
+{
+  "health": {
+    "status": "ok",
+    "max_context": 262144,
+    "model": "qwen3.8-flash-next-iq3_xxs",
+    "images": false,
+    "api_key": false,
+    "image_generation": false,
+    "loaded": true,
+    "service": "strata"
+  },
+  "gpu_used_free_mib": "11332, 4721",
+  "ram_available_gib": 34.5,
+  "actual_expert_slots": 1980,
+  "server_pid": 10832,
+  "config": "E:\\Coder\\LLM\\Strata\\reports\\tobeo-20261114\\four-quant-benchmark\\needle-followup-runs\\IQ3_XXS\\needles-256k.config.json",
+  "at": "2026-11-15T20:41:57.762273+08:00"
+}

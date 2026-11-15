@@ -1,0 +1,6 @@
+{
+  "phase": "failed",
+  "at": "2026-11-14T20:39:46.569468+08:00",
+  "error": "IQ2_XS smoke gate: arithmetic=', or oranimationdee of：sike cont hier ta', I1='sike., or,,vin:ht k conttimehtikebeanikeikeante eighteenanan of, or,,ike,ike Cer', free=6624, slots=1558",
+  "traceback": "Traceback (most recent call last):\n  File \"E:\\Coder\\LLM\\Strata\\reports\\tobeo-20261114\\four-quant-benchmark\\prepare_and_smoke.py\", line 166, in <module>\n    main()\n  File \"E:\\Coder\\LLM\\Strata\\reports\\tobeo-20261114\\four-quant-benchmark\\prepare_and_smoke.py\", line 151, in main\n    raise RuntimeError(f\"{quant} smoke gate: arithmetic={a[:40]!r}, I1={b[:80]!r}, free={free}, slots={row['actual_expert_slots']}\")\nRuntimeError: IQ2_XS smoke gate: arithmetic=', or oranimationdee of：sike cont hier ta', I1='sike., or,,vin:ht k conttimehtikebeanikeikeante eighteenanan of, or,,ike,ike Cer', free=6624, slots=1558\n"
+}

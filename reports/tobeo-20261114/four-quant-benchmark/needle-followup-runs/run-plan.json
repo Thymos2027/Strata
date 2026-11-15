@@ -1,0 +1,37 @@
+{
+  "run_id": "needle-followup-20261115-201013",
+  "original": "../comprehensive-runs",
+  "plan": [
+    [
+      "Q2_0",
+      262144,
+      "256k",
+      "needles-256k"
+    ],
+    [
+      "IQ2_XS",
+      262144,
+      "256k",
+      "needles-256k"
+    ],
+    [
+      "IQ3_XXS",
+      131072,
+      "32k,128k",
+      "needles-128k-utf8"
+    ],
+    [
+      "IQ3_XXS",
+      262144,
+      "256k",
+      "needles-256k"
+    ],
+    [
+      "IQ3_S",
+      262144,
+      "256k",
+      "needles-256k"
+    ]
+  ],
+  "reason": "262k label exceeded context; IQ3_XXS failed while printing GBK text"
+}

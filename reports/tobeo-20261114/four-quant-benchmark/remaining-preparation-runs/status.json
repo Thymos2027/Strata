@@ -1,0 +1,6 @@
+{
+  "phase": "failed",
+  "at": "2026-11-14T23:22:31.797795+08:00",
+  "error": "IQ3_XXS smoke gate: arithmetic='paper Be BOTH web -  news yourf EXm magn', I1='(M.Ffolding duaCOLORh1 AN metalvo5el厚度 SE d a3d \\n\\n (e2gBOOK -et F CLASS5 j宏\\n\\n（-2', free=4809, slots=1980",
+  "traceback": "Traceback (most recent call last):\n  File \"E:\\Coder\\LLM\\Strata\\reports\\tobeo-20261114\\four-quant-benchmark\\resume_other_quants.py\", line 12, in <module>\n    work.main()\n  File \"E:\\Coder\\LLM\\Strata\\reports\\tobeo-20261114\\four-quant-benchmark\\prepare_and_smoke.py\", line 151, in main\n    raise RuntimeError(f\"{quant} smoke gate: arithmetic={a[:40]!r}, I1={b[:80]!r}, free={free}, slots={row['actual_expert_slots']}\")\nRuntimeError: IQ3_XXS smoke gate: arithmetic='paper Be BOTH web -  news yourf EXm magn', I1='(M.Ffolding duaCOLORh1 AN metalvo5el厚度 SE d a3d \\n\\n (e2gBOOK -et F CLASS5 j宏\\n\\n（-2', free=4809, slots=1980\n"
+}

@@ -1,0 +1,125 @@
+{
+  "quant": "IQ3_XXS",
+  "health": {
+    "status": "ok",
+    "max_context": 32768,
+    "model": "qwen3.8-flash-next-iq3_xxs",
+    "images": false,
+    "api_key": false,
+    "image_generation": false,
+    "loaded": true,
+    "service": "strata"
+  },
+  "arithmetic": {
+    "request": {
+      "model": "qwen3.8-flash-next-iq3_xxs",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Return only the result of 17 times 19."
+        }
+      ],
+      "stream": false,
+      "temperature": 0,
+      "max_tokens": 96,
+      "reasoning_effort": "none",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    "response": {
+      "id": "chatcmpl-d8739fa7432446bfa80eb1b0",
+      "object": "chat.completion",
+      "created": 1794669746,
+      "model": "qwen3.8-flash-next-iq3_xxs",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "paper Be BOTH web -  news yourf EXm magn-exec. Ds\nn BUILDg (2maxsswith r g micro b ANN, Charity5BFBAN execution EX"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 25,
+        "completion_tokens": 41,
+        "total_tokens": 66,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 25,
+        "prompt_ms": 578.8,
+        "prompt_per_token_ms": 23.152,
+        "prompt_per_second": 43.2,
+        "predicted_n": 41,
+        "predicted_ms": 2133.5,
+        "predicted_per_token_ms": 52.037,
+        "predicted_per_second": 19.2,
+        "draft_n": 17,
+        "draft_n_accepted": 0
+      }
+    }
+  },
+  "instruction": {
+    "request": {
+      "model": "qwen3.8-flash-next-iq3_xxs",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Return only a JSON object with ok set to true and count set to the integer 3. No other keys."
+        }
+      ],
+      "stream": false,
+      "temperature": 0,
+      "max_tokens": 96,
+      "reasoning_effort": "none",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    "response": {
+      "id": "chatcmpl-87354dc21f5a4cd09fe7d1a8",
+      "object": "chat.completion",
+      "created": 1794669749,
+      "model": "qwen3.8-flash-next-iq3_xxs",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "(M.Ffolding duaCOLORh1 AN metalvo5el厚度 SE d a3d \n\n (e2gBOOK -et F CLASS5 j宏\n\n（-2d. 直接B车0h、xocto o（(p docv feed"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 35,
+        "completion_tokens": 59,
+        "total_tokens": 94,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 35,
+        "prompt_ms": 425.8,
+        "prompt_per_token_ms": 12.166,
+        "prompt_per_second": 82.2,
+        "predicted_n": 59,
+        "predicted_ms": 1963.1,
+        "predicted_per_token_ms": 33.273,
+        "predicted_per_second": 30.1,
+        "draft_n": 12,
+        "draft_n_accepted": 0
+      }
+    }
+  },
+  "gpu_used_free_mib": "11244, 4809",
+  "actual_expert_slots": 1980
+}

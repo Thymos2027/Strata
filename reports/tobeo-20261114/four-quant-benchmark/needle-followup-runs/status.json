@@ -1,0 +1,27 @@
+{
+  "phase": "finished",
+  "at": "2026-11-15T21:03:57.153715+08:00",
+  "run_id": "needle-followup-20261115-201013",
+  "pid": 18776,
+  "counts": {
+    "Q2_0": {
+      "warmup": 1,
+      "summary": 1
+    },
+    "IQ2_XS": {
+      "warmup": 1,
+      "failures": 1,
+      "summary": 1
+    },
+    "IQ3_XXS": {
+      "warmup": 2,
+      "failures": 2,
+      "summary": 2
+    },
+    "IQ3_S": {
+      "warmup": 1,
+      "failures": 1,
+      "summary": 1
+    }
+  }
+}

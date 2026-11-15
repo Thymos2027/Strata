@@ -1,0 +1,20 @@
+# Keep the measured responses, scores, failures, plans and final status.
+# Auxiliary launch/calibration records stay on this machine; do not delete them.
+launcher.json
+warmup.jsonl
+calibration.json
+calibration.jsonl
+
+# Keep the main and long-context configuration/load snapshots for reproduction.
+# The short configuration probes are diagnostic only, not matched comparisons.
+cache-on.config.json
+cache-on.load.json
+cpu-share-off.config.json
+cpu-share-off.load.json
+mtp-off.config.json
+mtp-off.load.json
+
+# Generated standard-suite prose and repeated corpus provenance. Keep the
+# suite config, outputs and results, including their nonconforming verdicts.
+/comprehensive-runs/*/standard-v1/README.md
+/comprehensive-runs/*/standard-v1/provenance/

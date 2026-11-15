@@ -1,0 +1,6 @@
+{
+  "phase": "failed",
+  "at": "2026-11-15T11:01:50.252303+08:00",
+  "error": "IQ3_S smoke gate: arithmetic='323', I1='```json\\n{\\n  \"ok\": true,\\n  \"count\": 3\\n}\\n```', free=3907, slots=1934",
+  "traceback": "Traceback (most recent call last):\n  File \"E:\\Coder\\LLM\\Strata\\reports\\tobeo-20261114\\four-quant-benchmark\\smoke_iq3s.py\", line 12, in <module>\n    work.main()\n  File \"E:\\Coder\\LLM\\Strata\\reports\\tobeo-20261114\\four-quant-benchmark\\prepare_and_smoke.py\", line 151, in main\n    raise RuntimeError(f\"{quant} smoke gate: arithmetic={a[:40]!r}, I1={b[:80]!r}, free={free}, slots={row['actual_expert_slots']}\")\nRuntimeError: IQ3_S smoke gate: arithmetic='323', I1='```json\\n{\\n  \"ok\": true,\\n  \"count\": 3\\n}\\n```', free=3907, slots=1934\n"
+}
