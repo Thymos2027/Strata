@@ -1,0 +1,17 @@
+{
+  "phase": "ready",
+  "at": "2026-11-16T11:24:02.765810+08:00",
+  "server_pid": 116060,
+  "url": "http://127.0.0.1:8080",
+  "health": {
+    "status": "ok",
+    "max_context": 32768,
+    "model": "qwen3.8-flash-next-iq3_s",
+    "images": false,
+    "api_key": false,
+    "image_generation": false,
+    "loaded": true,
+    "service": "strata"
+  },
+  "gpu_used_free_mib": "12420, 3633"
+}

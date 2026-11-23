@@ -1,0 +1,25 @@
+@echo off
+setlocal
+set "PYTHONUTF8=1"
+title Strata IQ3_S
+cd /d "%~dp0"
+set "STRATA_ENGINE_DIR=%~dp0build-native-baseline\build-main-c4d90462-cuda132-sm120"
+set "STRATA_CUDA_BIN=%~dp0build-native-baseline\toolchains\cuda-13.2.0\bin\x64"
+if not exist "%STRATA_ENGINE_DIR%\strata.exe" (
+  echo Missing engine: %STRATA_ENGINE_DIR%\strata.exe
+  pause
+  exit /b 1
+)
+for %%D in (cublas64_13.dll cublasLt64_13.dll) do (
+  if not exist "%STRATA_CUDA_BIN%\%%D" (
+    echo Missing CUDA DLL: %STRATA_CUDA_BIN%\%%D
+    pause
+    exit /b 1
+  )
+)
+set "PATH=%STRATA_ENGINE_DIR%;%STRATA_CUDA_BIN%;%PATH%"
+echo Strata Qwen3.8 IQ3_S - http://127.0.0.1:8080
+echo Press Ctrl+C to stop the server.
+"%~dp0.venv\Scripts\python.exe" -u -m serve.server --engine strata --config "%~dp0strata-iq3_s.json" --port 8080
+if errorlevel 1 pause
+endlocal

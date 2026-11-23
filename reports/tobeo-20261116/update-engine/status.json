@@ -1,0 +1,61 @@
+{
+  "revision": "28dee791c97645b18fe386c599b288c71f4cb272",
+  "engine_version": "0.1.60.1",
+  "commands": [
+    {
+      "label": "configure",
+      "args": [
+        "D:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin\\cmake.exe",
+        "-S",
+        "E:\\Coder\\LLM\\Strata\\build-native-baseline\\src-main-28dee791c",
+        "-B",
+        "E:\\Coder\\LLM\\Strata\\build-native-baseline\\build-main-28dee791c-cuda132-sm120",
+        "-G",
+        "Ninja",
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DSTRATA_ENABLE_CUDA=ON",
+        "-DSTRATA_NATIVE_EXPERTS=ON",
+        "-DCMAKE_CUDA_ARCHITECTURES=120",
+        "-DCUDAToolkit_ROOT=E:/Coder/LLM/Strata/build-native-baseline/toolchains/cuda-13.2.0",
+        "-DCMAKE_CUDA_COMPILER=E:/Coder/LLM/Strata/build-native-baseline/toolchains/cuda-13.2.0/bin/nvcc.exe",
+        "-DCMAKE_C_COMPILER=D:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.42.34433/bin/HostX64/x64/cl.exe",
+        "-DCMAKE_CXX_COMPILER=D:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.42.34433/bin/HostX64/x64/cl.exe",
+        "-DCMAKE_CUDA_HOST_COMPILER=D:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.42.34433/bin/HostX64/x64/cl.exe",
+        "-DSTRATA_BUILD_TESTS=OFF",
+        "-DSTRATA_BUILD_CONVERSATION_TESTS=ON"
+      ],
+      "log": "E:\\Coder\\LLM\\Strata\\reports\\tobeo-20261116\\update-engine\\configure.log",
+      "exit_code": 0
+    },
+    {
+      "label": "build",
+      "args": [
+        "D:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin\\cmake.exe",
+        "--build",
+        "E:\\Coder\\LLM\\Strata\\build-native-baseline\\build-main-28dee791c-cuda132-sm120",
+        "--target",
+        "strata",
+        "conversation_cache_test",
+        "conversation_segment_pool_test",
+        "conversation_buffer_pool_test",
+        "park_pool_policy_test",
+        "conversation_split_failure_test",
+        "--parallel",
+        "4"
+      ],
+      "log": "E:\\Coder\\LLM\\Strata\\reports\\tobeo-20261116\\update-engine\\build.log",
+      "exit_code": 1
+    }
+  ],
+  "phase": "failed-old-service-preserved",
+  "updated_at": "2026-11-16T11:40:43.380569+08:00",
+  "runner_pid": 22632,
+  "toolchain": {
+    "vs": "D:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools",
+    "cuda": "E:\\Coder\\LLM\\Strata\\build-native-baseline\\toolchains\\cuda-13.2.0",
+    "arch": "120",
+    "ggml": "vendored third_party/strata-ggml"
+  },
+  "error": "RuntimeError('build failed: 1; see E:\\\\Coder\\\\LLM\\\\Strata\\\\reports\\\\tobeo-20261116\\\\update-engine\\\\build.log')",
+  "traceback": "Traceback (most recent call last):\n  File \"E:\\Coder\\LLM\\Strata\\reports\\tobeo-20261116\\update-engine\\run.py\", line 148, in main\n    command(\"build\", [cmake, \"--build\", BUILD, \"--target\", \"strata\", *TESTS, \"--parallel\", \"4\"], env)\n  File \"E:\\Coder\\LLM\\Strata\\reports\\tobeo-20261116\\update-engine\\run.py\", line 56, in command\n    raise RuntimeError(f\"{label} failed: {result.returncode}; see {row['log']}\")\nRuntimeError: build failed: 1; see E:\\Coder\\LLM\\Strata\\reports\\tobeo-20261116\\update-engine\\build.log\n"
+}

@@ -95,6 +95,13 @@
 
 ### 文档维护
 
+- [x] 2026-11-16：完成上游同步状态核对和新版引擎后台流程准备。`git fetch upstream main` 成功，上游 `baf16363b` 已在本机 `28dee791c` 中，相关引擎源码无差异；已建立干净 worktree、保留原引擎并启动后台构建流程。证据：[更新记录](tobeo-20261116/update-engine/README.md)。仅标记核对与后台提交完成，不代表构建或新服务验收通过。
+- [ ] 2026-11-16：从 `28dee791c` 构建 CUDA 0.1.60.1，运行五项缓存测试后切换本机 IQ3_S 服务并更新 BAT。2026-11-23 回读 [status.json](tobeo-20261116/update-engine/status.json) 和 `build.log`：配置成功，两个缓存测试的 `std::aligned_alloc` 在 MSVC 下编译失败，状态为 `failed-old-service-preserved`；测试、服务切换及新版 BAT 发布未执行。此项保留未完成，详见[结果复核](tobeo-20261116/update-engine/README.md)。
+
+- [x] 2026-11-16：按用户偏好调整日常 `run-iq3_s.bat`，补充 CUDA DLL 检查和 PATH，并将日常配置对齐已运行的 32K/1500 专家预算配置。证据：[本机启动记录](tobeo-20261116/local-start/README.md)。回读后台状态 ready 与短请求答案 323，GPU 空闲 3633 MiB；本次仅静态核对 BAT 和配置，未执行新 BAT、未停当前服务、未新增性能实验。
+
+- [x] 2026-11-16：按用户要求关闭占用 8080 的 Maya 服务及关联启动进程，释放端口后提交本机 Qwen3.8 IQ3_S 后台启动与自动短请求校验。证据：[启动记录及日志入口](tobeo-20261116/local-start/README.md)。已确认启动器 PID 70212、服务 PID 116060，初始状态 loading；本轮未等待加载和推理完成，不能记为模型验收或 benchmark 完成。
+
 - [x] 2026-11-16：完成四量化 benchmark 的[阶段性收尾与 Git 证据筛选](tobeo-20261114/four-quant-benchmark/README.md)。依据 11 月 15 日已结束的主矩阵和 needle 补测，冻结已测、失败及未测范围；保留报告、脚本、逐次结果和主要配置，辅助运行产物仅留本机。本次仅整理文档与忽略规则，未新增实验，未完成下方全面 benchmark 验收。
 - [ ] 四量化全面 benchmark 尚未验收。2026-11-15 的[复核](tobeo-20261114/four-quant-benchmark/COMPREHENSIVE_REVIEW.md)与 needle 补测已覆盖 32K、128K、约 249K 检索；但主速度请求输出长度不一致，标准草案报告均 nonconforming。HumanEval 正式判分、独立工具调用、取消/超上下文恢复和多 slot 并发未测。IQ2_XS、IQ3_XXS 有持续的质量失败；IQ3_S 的长检索与思考模式仍失败。这些缺口须补测或明确收口，不能把本轮标为同参考报告覆盖的完整结果。
 - [x] 2026-11-15：完成四量化[needle 缺口补测与复核](tobeo-20261114/four-quant-benchmark/COMPREHENSIVE_REVIEW.md#2026-11-15-needle-补测验收)。证据：[独立状态](tobeo-20261114/four-quant-benchmark/needle-followup-runs/status.json)为 `finished`，18/18 条计划请求返回；Q2_0 约 249K 深度三题 3/3，IQ2_XS、IQ3_XXS、IQ3_S 各 0/3；IQ3_XXS 32K/128K 六题 0/6。仅完成这些检索项，其他 benchmark 缺口保留未完成。
