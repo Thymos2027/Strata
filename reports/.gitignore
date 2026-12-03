@@ -1,0 +1,27 @@
+# Unified ignore rules for local experiment runtime artifacts under reports/.
+# Keeps written reports (*.md), scripts, and compact path-free summaries trackable
+# while keeping raw per-run outputs, logs, traces, and local-path configs on disk only.
+
+# Per-run output directories
+**/runs/
+**/runs-failed-*/
+**/runs-resume-*/
+**/preflight-*/
+**/repro-*/
+**/tile128_debug-*/
+**/iq3s_repro-*/
+**/sweep-*/i*/
+
+# Runtime configs, raw responses, logs, and profiler captures
+**/server.json
+**/result.json
+**/status.json
+**/summary-*-20*.json
+**/*.log
+**/*.jsonl
+**/*.pid
+**/*.etl
+**/*.nsys-rep
+**/*.ncu-rep
+**/*.sqlite
+**/__pycache__/
