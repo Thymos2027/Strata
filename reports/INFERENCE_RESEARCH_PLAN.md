@@ -106,6 +106,8 @@
 
 - [x] 2026-12-01：将 `upstream/main` 的 `8db8753d5` 合并到本机 `main`（合并提交 `89f40f8bd`），纳入 586 个上游提交。Git 确认无合并冲突，本机 `main` 已包含上游全部提交，应用、服务、终端和引擎源码目录与上游一致。验收范围为 Git 历史及源码差异核对，未构建或运行模型。
 
+- [x] 2026-12-03：将 `upstream/main` 的 `03bb4f48b` 合并到本机 `main`（合并提交 `47b8b541c`），纳入 308 个上游提交，源码版本为 Strata 0.2.24、引擎 0.1.72。Git 确认合并无冲突，本机 `main` 已包含上游全部提交，应用、服务、终端及引擎源码与上游一致。验证范围为 Git 历史和源码差异，未构建、运行模型或切换服务。
+
 - [x] 2026-11-23：核对用户完成的 CUDA 13.2 / MSVC 14.42 / sm120 配置，并提交当前源码 `ae800d153` 的后台 `strata` 构建及 0.1.66 版本检查。第二次启动已进入 `building`，实际 Python PID 33456；证据：[后台状态](../build-native-baseline/build-main-ae800d153-cuda132-sm120/attempt02/status.json)及同目录 `building.stdout.log`、`building.stderr.log`。第一次 CMD 包装流程提前失败，记录保留于构建目录根部。仅完成配置核对与后台启动，未等待编译或运行模型。
 - [x] 2026-11-23：回读上述后台状态与日志，完成 CUDA 引擎编译和版本验收；144/144 步完成链接，状态 `build-and-version-check-passed`，版本输出 `strata 0.1.66`。证据：同一 `attempt02/status.json`、`building.stdout.log`、`version.stdout.log`。编译含警告，未运行测试或模型请求；不据此声明推理正确性或性能通过。
 - [ ] 2026-11-23：配置现有 IQ3_S 并校验真实请求、实际专家槽位及显存余量。编译验收时 8080 为 Maya Inkling 2 Mini（Python PID 19940），GPU 已用 15710 MiB、余 343 MiB；未停止 Maya 或启动第二个模型。原引擎和日常 BAT 未替换，需先确定现有服务的处理方式。
