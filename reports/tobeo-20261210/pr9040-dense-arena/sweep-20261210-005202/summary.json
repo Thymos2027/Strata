@@ -1,0 +1,330 @@
+{
+  "timestamp": "20261210-005202",
+  "invariance": {
+    "sha_match": false,
+    "stock": {
+      "label": "stock_unset",
+      "engine_dir": "E:\\Coder\\LLM\\Strata\\build-native-baseline\\build-q4lite-3c18849d1-cuda132-sm120",
+      "env": {},
+      "gpu_after_load": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 15305 MiB, 748 MiB",
+      "slots": 6746,
+      "vram_free_loaded_mib": 1531,
+      "dense_lines": [
+        "strata generate: expert cache auto: 11.01 GiB free, 1280 MiB reserved (+338 MiB for the draft head, +192 MiB for what is allocated after the cache) -> 7170 slots",
+        "strata generate: expert cache 6746 slots, 8.67 GiB of VRAM; policy is",
+        "strata serve: 1531 MiB of VRAM free with everything loaded",
+        "strata serve: after the expert cache was written 1874 MiB were free; 343 MiB were taken since (priced: 338 MiB of draft head and buffers + 192 MiB for the rest), 5 MiB of it for the rest",
+        "strata verify: capturing the 1-token window (1531 MiB of VRAM free)",
+        "strata verify: capturing the 2-token window (1525 MiB of VRAM free)",
+        "strata verify: capturing the 3-token window (1521 MiB of VRAM free)",
+        "strata verify: capturing the 4-token window (1464 MiB of VRAM free)",
+        "strata verify: capturing the 5-token window (1511 MiB of VRAM free)",
+        "strata verify: capturing the 6-token window (1503 MiB of VRAM free)",
+        "strata verify: capturing the 7-token window (1499 MiB of VRAM free)",
+        "strata verify: capturing the 8-token window (1491 MiB of VRAM free)"
+      ],
+      "runs": [
+        {
+          "prompt": "code",
+          "wall_s": 1.268,
+          "prompt_n": 47,
+          "cache_n": 0,
+          "predicted_n": 256,
+          "prompt_per_second": 285.4,
+          "predicted_per_second": 238.2,
+          "draft_accepted": null,
+          "draft_total": null,
+          "sha16": "44eb39a5aa166ca3"
+        }
+      ]
+    },
+    "pr_unset": {
+      "label": "pr9040_unset",
+      "engine_dir": "E:\\Coder\\LLM\\Strata\\build-native-baseline\\build-pr9040-17d22434-cuda132-sm120",
+      "env": {},
+      "gpu_after_load": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 15291 MiB, 762 MiB",
+      "slots": 6761,
+      "vram_free_loaded_mib": 1484,
+      "dense_lines": [
+        "strata generate: expert cache auto: 11.01 GiB free, 1280 MiB reserved (+338 MiB for the draft head, +192 MiB for what is allocated after the cache) -> 7170 slots",
+        "strata generate: expert cache 6761 slots, 8.69 GiB of VRAM; policy is",
+        "strata serve: 1484 MiB of VRAM free with everything loaded",
+        "strata serve: after the expert cache was written 1874 MiB were free; 390 MiB were taken since (priced: 338 MiB of draft head and buffers + 192 MiB for the rest), 52 MiB of it for the rest",
+        "strata verify: capturing the 1-token window (1484 MiB of VRAM free)",
+        "strata verify: capturing the 2-token window (1478 MiB of VRAM free)",
+        "strata verify: capturing the 3-token window (1474 MiB of VRAM free)",
+        "strata verify: capturing the 4-token window (1468 MiB of VRAM free)",
+        "strata verify: capturing the 5-token window (1464 MiB of VRAM free)",
+        "strata verify: capturing the 6-token window (1456 MiB of VRAM free)",
+        "strata verify: capturing the 7-token window (1452 MiB of VRAM free)",
+        "strata verify: capturing the 8-token window (1444 MiB of VRAM free)"
+      ],
+      "runs": [
+        {
+          "prompt": "code",
+          "wall_s": 1.465,
+          "prompt_n": 47,
+          "cache_n": 0,
+          "predicted_n": 256,
+          "prompt_per_second": 288.7,
+          "predicted_per_second": 200.5,
+          "draft_accepted": null,
+          "draft_total": null,
+          "sha16": "0ec4e0b7f7a2c1f2"
+        }
+      ]
+    }
+  },
+  "abba": [
+    {
+      "label": "ab_01_off",
+      "engine_dir": "E:\\Coder\\LLM\\Strata\\build-native-baseline\\build-pr9040-17d22434-cuda132-sm120",
+      "env": {
+        "STRATA_NATIVE_DENSE_ARENA": "0"
+      },
+      "gpu_after_load": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 15265 MiB, 788 MiB",
+      "slots": 6739,
+      "vram_free_loaded_mib": 1478,
+      "dense_lines": [
+        "strata generate: expert cache auto: 11.01 GiB free, 1280 MiB reserved (+338 MiB for the draft head, +192 MiB for what is allocated after the cache) -> 7170 slots",
+        "strata generate: expert cache 6739 slots, 8.66 GiB of VRAM; policy is",
+        "strata serve: 1478 MiB of VRAM free with everything loaded",
+        "strata serve: after the expert cache was written 1875 MiB were free; 397 MiB were taken since (priced: 338 MiB of draft head and buffers + 192 MiB for the rest), 59 MiB of it for the rest",
+        "strata verify: capturing the 1-token window (1434 MiB of VRAM free)",
+        "strata verify: capturing the 2-token window (1428 MiB of VRAM free)",
+        "strata verify: capturing the 3-token window (1475 MiB of VRAM free)",
+        "strata verify: capturing the 4-token window (1469 MiB of VRAM free)",
+        "strata verify: capturing the 5-token window (1465 MiB of VRAM free)",
+        "strata verify: capturing the 6-token window (1457 MiB of VRAM free)",
+        "strata verify: capturing the 7-token window (1453 MiB of VRAM free)",
+        "strata verify: capturing the 8-token window (1445 MiB of VRAM free)"
+      ],
+      "runs": [
+        {
+          "prompt": "code",
+          "wall_s": 1.276,
+          "prompt_n": 47,
+          "cache_n": 0,
+          "predicted_n": 256,
+          "prompt_per_second": 269.5,
+          "predicted_per_second": 233.4,
+          "draft_accepted": null,
+          "draft_total": null,
+          "sha16": "6ed6b0ef81c8cf8d"
+        },
+        {
+          "prompt": "prose",
+          "wall_s": 1.783,
+          "prompt_n": 66,
+          "cache_n": 0,
+          "predicted_n": 256,
+          "prompt_per_second": 347.4,
+          "predicted_per_second": 162.5,
+          "draft_accepted": null,
+          "draft_total": null,
+          "sha16": "25a99a2d4ea4b5f7"
+        },
+        {
+          "prompt": "json",
+          "wall_s": 1.278,
+          "prompt_n": 58,
+          "cache_n": 0,
+          "predicted_n": 256,
+          "prompt_per_second": 339.2,
+          "predicted_per_second": 235.4,
+          "draft_accepted": null,
+          "draft_total": null,
+          "sha16": "93e85e3c547e75cd"
+        }
+      ]
+    },
+    {
+      "label": "ab_02_on",
+      "engine_dir": "E:\\Coder\\LLM\\Strata\\build-native-baseline\\build-pr9040-17d22434-cuda132-sm120",
+      "env": {
+        "STRATA_NATIVE_DENSE_ARENA": "1"
+      },
+      "gpu_after_load": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 15298 MiB, 755 MiB",
+      "slots": 7176,
+      "vram_free_loaded_mib": 1484,
+      "dense_lines": [
+        "native dense: STRATA_NATIVE_DENSE_ARENA=1: 492 matrices packed into 1 arena (1596.3 MiB slab, 1598.0 MiB actual free drop)",
+        "strata generate: expert cache auto: 11.57 GiB free, 1280 MiB reserved (+338 MiB for the draft head, +192 MiB for what is allocated after the cache) -> 7601 slots",
+        "strata generate: expert cache 7176 slots, 9.22 GiB of VRAM; policy is",
+        "strata serve: 1484 MiB of VRAM free with everything loaded",
+        "strata serve: after the expert cache was written 1874 MiB were free; 390 MiB were taken since (priced: 338 MiB of draft head and buffers + 192 MiB for the rest), 52 MiB of it for the rest",
+        "strata verify: capturing the 1-token window (1484 MiB of VRAM free)",
+        "strata verify: capturing the 2-token window (1427 MiB of VRAM free)",
+        "strata verify: capturing the 3-token window (1423 MiB of VRAM free)",
+        "strata verify: capturing the 4-token window (1468 MiB of VRAM free)",
+        "strata verify: capturing the 5-token window (1464 MiB of VRAM free)",
+        "strata verify: capturing the 6-token window (1456 MiB of VRAM free)",
+        "strata verify: capturing the 7-token window (1452 MiB of VRAM free)",
+        "strata verify: capturing the 8-token window (1444 MiB of VRAM free)"
+      ],
+      "runs": [
+        {
+          "prompt": "code",
+          "wall_s": 1.289,
+          "prompt_n": 47,
+          "cache_n": 0,
+          "predicted_n": 256,
+          "prompt_per_second": 297.1,
+          "predicted_per_second": 227.4,
+          "draft_accepted": null,
+          "draft_total": null,
+          "sha16": "cad98dd43ef53d16"
+        },
+        {
+          "prompt": "prose",
+          "wall_s": 1.933,
+          "prompt_n": 66,
+          "cache_n": 0,
+          "predicted_n": 256,
+          "prompt_per_second": 366.1,
+          "predicted_per_second": 146.5,
+          "draft_accepted": null,
+          "draft_total": null,
+          "sha16": "90d156e8c6fb003a"
+        },
+        {
+          "prompt": "json",
+          "wall_s": 1.169,
+          "prompt_n": 58,
+          "cache_n": 0,
+          "predicted_n": 256,
+          "prompt_per_second": 340.0,
+          "predicted_per_second": 257.6,
+          "draft_accepted": null,
+          "draft_total": null,
+          "sha16": "dc68949c1bfa3686"
+        }
+      ]
+    },
+    {
+      "label": "ab_03_on",
+      "engine_dir": "E:\\Coder\\LLM\\Strata\\build-native-baseline\\build-pr9040-17d22434-cuda132-sm120",
+      "env": {
+        "STRATA_NATIVE_DENSE_ARENA": "1"
+      },
+      "gpu_after_load": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 15208 MiB, 845 MiB",
+      "slots": 7199,
+      "vram_free_loaded_mib": 1483,
+      "dense_lines": [
+        "native dense: STRATA_NATIVE_DENSE_ARENA=1: 492 matrices packed into 1 arena (1596.3 MiB slab, 1598.0 MiB actual free drop)",
+        "strata generate: expert cache auto: 11.57 GiB free, 1280 MiB reserved (+338 MiB for the draft head, +192 MiB for what is allocated after the cache) -> 7601 slots",
+        "strata generate: expert cache 7199 slots, 9.25 GiB of VRAM; policy is",
+        "strata serve: 1483 MiB of VRAM free with everything loaded",
+        "strata serve: after the expert cache was written 1873 MiB were free; 390 MiB were taken since (priced: 338 MiB of draft head and buffers + 192 MiB for the rest), 52 MiB of it for the rest",
+        "strata verify: capturing the 1-token window (1483 MiB of VRAM free)",
+        "strata verify: capturing the 2-token window (1465 MiB of VRAM free)",
+        "strata verify: capturing the 3-token window (1461 MiB of VRAM free)",
+        "strata verify: capturing the 4-token window (1404 MiB of VRAM free)",
+        "strata verify: capturing the 5-token window (1400 MiB of VRAM free)",
+        "strata verify: capturing the 6-token window (1443 MiB of VRAM free)",
+        "strata verify: capturing the 7-token window (1439 MiB of VRAM free)",
+        "strata verify: capturing the 8-token window (1431 MiB of VRAM free)"
+      ],
+      "runs": [
+        {
+          "prompt": "code",
+          "wall_s": 1.239,
+          "prompt_n": 47,
+          "cache_n": 0,
+          "predicted_n": 256,
+          "prompt_per_second": 305.6,
+          "predicted_per_second": 237.0,
+          "draft_accepted": null,
+          "draft_total": null,
+          "sha16": "7e84644d4a4bbcb7"
+        },
+        {
+          "prompt": "prose",
+          "wall_s": 1.904,
+          "prompt_n": 66,
+          "cache_n": 0,
+          "predicted_n": 256,
+          "prompt_per_second": 354.6,
+          "predicted_per_second": 151.6,
+          "draft_accepted": null,
+          "draft_total": null,
+          "sha16": "7c5369deae3dd3ba"
+        },
+        {
+          "prompt": "json",
+          "wall_s": 1.269,
+          "prompt_n": 58,
+          "cache_n": 0,
+          "predicted_n": 256,
+          "prompt_per_second": 338.0,
+          "predicted_per_second": 234.2,
+          "draft_accepted": null,
+          "draft_total": null,
+          "sha16": "2a04e91d0a3e5978"
+        }
+      ]
+    },
+    {
+      "label": "ab_04_off",
+      "engine_dir": "E:\\Coder\\LLM\\Strata\\build-native-baseline\\build-pr9040-17d22434-cuda132-sm120",
+      "env": {
+        "STRATA_NATIVE_DENSE_ARENA": "0"
+      },
+      "gpu_after_load": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 15264 MiB, 789 MiB",
+      "slots": 6777,
+      "vram_free_loaded_mib": 1503,
+      "dense_lines": [
+        "strata generate: expert cache auto: 11.01 GiB free, 1280 MiB reserved (+338 MiB for the draft head, +192 MiB for what is allocated after the cache) -> 7170 slots",
+        "strata generate: expert cache 6777 slots, 8.71 GiB of VRAM; policy is",
+        "strata serve: 1503 MiB of VRAM free with everything loaded",
+        "strata serve: after the expert cache was written 1862 MiB were free; 359 MiB were taken since (priced: 338 MiB of draft head and buffers + 192 MiB for the rest), 21 MiB of it for the rest",
+        "strata verify: capturing the 1-token window (1503 MiB of VRAM free)",
+        "strata verify: capturing the 2-token window (1497 MiB of VRAM free)",
+        "strata verify: capturing the 3-token window (1493 MiB of VRAM free)",
+        "strata verify: capturing the 4-token window (1436 MiB of VRAM free)",
+        "strata verify: capturing the 5-token window (1483 MiB of VRAM free)",
+        "strata verify: capturing the 6-token window (1475 MiB of VRAM free)",
+        "strata verify: capturing the 7-token window (1471 MiB of VRAM free)",
+        "strata verify: capturing the 8-token window (1463 MiB of VRAM free)"
+      ],
+      "runs": [
+        {
+          "prompt": "code",
+          "wall_s": 1.341,
+          "prompt_n": 47,
+          "cache_n": 0,
+          "predicted_n": 256,
+          "prompt_per_second": 291.4,
+          "predicted_per_second": 220.0,
+          "draft_accepted": null,
+          "draft_total": null,
+          "sha16": "d47e041af734d2c6"
+        },
+        {
+          "prompt": "prose",
+          "wall_s": 1.777,
+          "prompt_n": 66,
+          "cache_n": 0,
+          "predicted_n": 256,
+          "prompt_per_second": 353.7,
+          "predicted_per_second": 161.4,
+          "draft_accepted": null,
+          "draft_total": null,
+          "sha16": "742d3d1873e7abd6"
+        },
+        {
+          "prompt": "json",
+          "wall_s": 1.452,
+          "prompt_n": 58,
+          "cache_n": 0,
+          "predicted_n": 256,
+          "prompt_per_second": 213.6,
+          "predicted_per_second": 221.1,
+          "draft_accepted": null,
+          "draft_total": null,
+          "sha16": "489b00534816a68c"
+        }
+      ]
+    }
+  ]
+}

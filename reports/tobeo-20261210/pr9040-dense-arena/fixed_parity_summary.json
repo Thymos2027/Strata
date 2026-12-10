@@ -1,0 +1,113 @@
+{
+  "timestamp": "20261210-005538",
+  "results": [
+    {
+      "label": "stock_unset",
+      "env": {},
+      "slots": 4934,
+      "vram_free_loaded_mib": 4388,
+      "dense_lines": [
+        "strata generate: expert cache 4934 slots, 6.35 GiB of VRAM; policy is",
+        "strata serve: #4870 mid-coverage expert cache (4934 of 10240 slots, 48.2%): adaptive defaults every 4 -> 2, swaps 96 -> 192, decay 0.70 -> 0.92",
+        "strata serve: 4388 MiB of VRAM free with everything loaded",
+        "strata verify: capturing the 1-token window (4388 MiB of VRAM free)",
+        "strata verify: capturing the 2-token window (4382 MiB of VRAM free)",
+        "strata verify: capturing the 3-token window (4378 MiB of VRAM free)",
+        "strata verify: capturing the 4-token window (4372 MiB of VRAM free)",
+        "strata verify: capturing the 5-token window (4368 MiB of VRAM free)",
+        "strata verify: capturing the 6-token window (4360 MiB of VRAM free)",
+        "strata verify: capturing the 7-token window (4356 MiB of VRAM free)",
+        "strata verify: capturing the 8-token window (4348 MiB of VRAM free)"
+      ],
+      "runs": [
+        {
+          "prompt": "code",
+          "cache_n": 0,
+          "predicted_n": 256,
+          "predicted_per_second": 165.5,
+          "sha16": "68f1125f56282d48"
+        },
+        {
+          "prompt": "json",
+          "cache_n": 0,
+          "predicted_n": 256,
+          "predicted_per_second": 188.5,
+          "sha16": "4c831aeb6dd20820"
+        }
+      ]
+    },
+    {
+      "label": "pr9040_unset",
+      "env": {},
+      "slots": 4934,
+      "vram_free_loaded_mib": 4388,
+      "dense_lines": [
+        "strata generate: expert cache 4934 slots, 6.35 GiB of VRAM; policy is",
+        "strata serve: #4870 mid-coverage expert cache (4934 of 10240 slots, 48.2%): adaptive defaults every 4 -> 2, swaps 96 -> 192, decay 0.70 -> 0.92",
+        "strata serve: 4388 MiB of VRAM free with everything loaded",
+        "strata verify: capturing the 1-token window (4388 MiB of VRAM free)",
+        "strata verify: capturing the 2-token window (4382 MiB of VRAM free)",
+        "strata verify: capturing the 3-token window (4378 MiB of VRAM free)",
+        "strata verify: capturing the 4-token window (4372 MiB of VRAM free)",
+        "strata verify: capturing the 5-token window (4368 MiB of VRAM free)",
+        "strata verify: capturing the 6-token window (4360 MiB of VRAM free)",
+        "strata verify: capturing the 7-token window (4356 MiB of VRAM free)",
+        "strata verify: capturing the 8-token window (4348 MiB of VRAM free)"
+      ],
+      "runs": [
+        {
+          "prompt": "code",
+          "cache_n": 0,
+          "predicted_n": 256,
+          "predicted_per_second": 174.7,
+          "sha16": "1205fa08df691ed1"
+        },
+        {
+          "prompt": "json",
+          "cache_n": 0,
+          "predicted_n": 256,
+          "predicted_per_second": 201.1,
+          "sha16": "b2e2cc0bf4a588a0"
+        }
+      ]
+    },
+    {
+      "label": "pr9040_on",
+      "env": {
+        "STRATA_NATIVE_DENSE_ARENA": "1"
+      },
+      "slots": 4934,
+      "vram_free_loaded_mib": 4956,
+      "dense_lines": [
+        "native dense: STRATA_NATIVE_DENSE_ARENA=1: 492 matrices packed into 1 arena (1596.3 MiB slab, 1598.0 MiB actual free drop)",
+        "strata generate: expert cache 4934 slots, 6.35 GiB of VRAM; policy is",
+        "strata serve: #4870 mid-coverage expert cache (4934 of 10240 slots, 48.2%): adaptive defaults every 4 -> 2, swaps 96 -> 192, decay 0.70 -> 0.92",
+        "strata serve: 4956 MiB of VRAM free with everything loaded",
+        "strata verify: capturing the 1-token window (4956 MiB of VRAM free)",
+        "strata verify: capturing the 2-token window (4950 MiB of VRAM free)",
+        "strata verify: capturing the 3-token window (4946 MiB of VRAM free)",
+        "strata verify: capturing the 4-token window (4940 MiB of VRAM free)",
+        "strata verify: capturing the 5-token window (4936 MiB of VRAM free)",
+        "strata verify: capturing the 6-token window (4928 MiB of VRAM free)",
+        "strata verify: capturing the 7-token window (4924 MiB of VRAM free)",
+        "strata verify: capturing the 8-token window (4916 MiB of VRAM free)"
+      ],
+      "runs": [
+        {
+          "prompt": "code",
+          "cache_n": 0,
+          "predicted_n": 256,
+          "predicted_per_second": 176.2,
+          "sha16": "f789465f7fb45e16"
+        },
+        {
+          "prompt": "json",
+          "cache_n": 0,
+          "predicted_n": 256,
+          "predicted_per_second": 202.6,
+          "sha16": "a290b604ea592ad2"
+        }
+      ]
+    }
+  ]
+}

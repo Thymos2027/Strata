@@ -1,0 +1,194 @@
+{
+  "timestamp": "20261210-010332",
+  "engine_dir": "E:\\Coder\\LLM\\Strata\\build-native-baseline\\build-pr9042-7520e32f4-cuda132-sm120",
+  "abba": [
+    {
+      "label": "ab_01_off",
+      "env": {
+        "STRATA_ATTN_SM120_EXACT": "0"
+      },
+      "gpu_after_load": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 14772 MiB, 1281 MiB",
+      "slots": 6751,
+      "vram_free_loaded_mib": 1479,
+      "runs": [
+        {
+          "prompt": "code",
+          "wall_s": 1.344,
+          "prompt_n": 47,
+          "cache_n": 0,
+          "predicted_n": 256,
+          "prompt_per_second": 244.5,
+          "predicted_per_second": 223.2,
+          "draft_accepted": null,
+          "draft_total": null,
+          "sha16": "eab941514b767983"
+        },
+        {
+          "prompt": "json",
+          "wall_s": 1.245,
+          "prompt_n": 58,
+          "cache_n": 0,
+          "predicted_n": 256,
+          "prompt_per_second": 308.0,
+          "predicted_per_second": 243.3,
+          "draft_accepted": null,
+          "draft_total": null,
+          "sha16": "df8b3e4f2ed33efe"
+        },
+        {
+          "prompt": "ctx_16k",
+          "wall_s": 12.105,
+          "prompt_n": 37551,
+          "cache_n": 0,
+          "predicted_n": 256,
+          "prompt_per_second": 3659.4,
+          "predicted_per_second": 141.2,
+          "draft_accepted": null,
+          "draft_total": null,
+          "sha16": "d7d68c1cb47d38cb"
+        }
+      ]
+    },
+    {
+      "label": "ab_02_on",
+      "env": {
+        "STRATA_ATTN_SM120_EXACT": "1"
+      },
+      "gpu_after_load": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 14742 MiB, 1311 MiB",
+      "slots": 6739,
+      "vram_free_loaded_mib": 1484,
+      "runs": [
+        {
+          "prompt": "code",
+          "wall_s": 1.269,
+          "prompt_n": 47,
+          "cache_n": 0,
+          "predicted_n": 256,
+          "prompt_per_second": 280.9,
+          "predicted_per_second": 236.6,
+          "draft_accepted": null,
+          "draft_total": null,
+          "sha16": "eab941514b767983"
+        },
+        {
+          "prompt": "json",
+          "wall_s": 1.218,
+          "prompt_n": 58,
+          "cache_n": 0,
+          "predicted_n": 256,
+          "prompt_per_second": 329.9,
+          "predicted_per_second": 249.7,
+          "draft_accepted": null,
+          "draft_total": null,
+          "sha16": "4b3050e500eb46c9"
+        },
+        {
+          "prompt": "ctx_16k",
+          "wall_s": 11.821,
+          "prompt_n": 37551,
+          "cache_n": 0,
+          "predicted_n": 256,
+          "prompt_per_second": 3681.8,
+          "predicted_per_second": 160.7,
+          "draft_accepted": null,
+          "draft_total": null,
+          "sha16": "b57c73280287d6d6"
+        }
+      ]
+    },
+    {
+      "label": "ab_03_on",
+      "env": {
+        "STRATA_ATTN_SM120_EXACT": "1"
+      },
+      "gpu_after_load": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 14764 MiB, 1289 MiB",
+      "slots": 6745,
+      "vram_free_loaded_mib": 1484,
+      "runs": [
+        {
+          "prompt": "code",
+          "wall_s": 1.327,
+          "prompt_n": 47,
+          "cache_n": 0,
+          "predicted_n": 256,
+          "prompt_per_second": 268.6,
+          "predicted_per_second": 227.9,
+          "draft_accepted": null,
+          "draft_total": null,
+          "sha16": "9cab0790b6569458"
+        },
+        {
+          "prompt": "json",
+          "wall_s": 1.261,
+          "prompt_n": 58,
+          "cache_n": 0,
+          "predicted_n": 256,
+          "prompt_per_second": 320.3,
+          "predicted_per_second": 243.5,
+          "draft_accepted": null,
+          "draft_total": null,
+          "sha16": "11bcae846860852b"
+        },
+        {
+          "prompt": "ctx_16k",
+          "wall_s": 11.685,
+          "prompt_n": 37551,
+          "cache_n": 0,
+          "predicted_n": 256,
+          "prompt_per_second": 3706.2,
+          "predicted_per_second": 169.7,
+          "draft_accepted": null,
+          "draft_total": null,
+          "sha16": "48f4fce7755ebd5d"
+        }
+      ]
+    },
+    {
+      "label": "ab_04_off",
+      "env": {
+        "STRATA_ATTN_SM120_EXACT": "0"
+      },
+      "gpu_after_load": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 14800 MiB, 1253 MiB",
+      "slots": 6749,
+      "vram_free_loaded_mib": 1484,
+      "runs": [
+        {
+          "prompt": "code",
+          "wall_s": 1.339,
+          "prompt_n": 47,
+          "cache_n": 0,
+          "predicted_n": 256,
+          "prompt_per_second": 287.8,
+          "predicted_per_second": 218.6,
+          "draft_accepted": null,
+          "draft_total": null,
+          "sha16": "d9ad669d2007e463"
+        },
+        {
+          "prompt": "json",
+          "wall_s": 1.256,
+          "prompt_n": 58,
+          "cache_n": 0,
+          "predicted_n": 256,
+          "prompt_per_second": 315.6,
+          "predicted_per_second": 243.5,
+          "draft_accepted": null,
+          "draft_total": null,
+          "sha16": "4c32c323a5189fec"
+        },
+        {
+          "prompt": "ctx_16k",
+          "wall_s": 11.767,
+          "prompt_n": 37551,
+          "cache_n": 0,
+          "predicted_n": 256,
+          "prompt_per_second": 3703.0,
+          "predicted_per_second": 160.4,
+          "draft_accepted": null,
+          "draft_total": null,
+          "sha16": "7d167b588256e2d5"
+        }
+      ]
+    }
+  ]
+}

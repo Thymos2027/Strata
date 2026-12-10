@@ -1,0 +1,64 @@
+{
+  "timestamp": "20261210-004415",
+  "engine": "E:\\Coder\\LLM\\Strata\\build-native-baseline\\build-pr-pin-cap-log-cuda132-sm120\\strata.exe",
+  "arms": [
+    {
+      "arm": "pbn1_unset",
+      "env": {
+        "STRATA_PIN_BY_NEED": "1"
+      },
+      "pin_lines": [
+        "strata generate: pin by need: 4313 of the 24576 ranked pairs taken as GPU-resident (STRATA_PIN_BY_NEED_SKIP=<n> sets it), 20263 candidates to pin",
+        "strata generate: pin by need: 1996 ranges, 28.97 GiB pinned, 75.0 % of the non-resident experts (48 of 48 layers have a PCIe share)",
+        "strata generate: expert arena: locked 18322 MiB in 1996 regions via working-set minimum + VirtualLock (18322 MiB of holes); pin by need: 1996 ranges registered (29695 MiB; cap 29.0 GiB (unset default)), the cap was reached; large pages refused for 50352619520 B (GetLargePageMinimum=2097152, VirtualAlloc error 1314); using 4 KB pages"
+      ],
+      "smoke": null
+    },
+    {
+      "arm": "pbn1_auto",
+      "env": {
+        "STRATA_PIN_BY_NEED": "1",
+        "STRATA_ARENA_PIN_GIB": "auto"
+      },
+      "pin_lines": [
+        "strata generate: pin by need: 4313 of the 24576 ranked pairs taken as GPU-resident (STRATA_PIN_BY_NEED_SKIP=<n> sets it), 20263 candidates to pin",
+        "strata generate: pin by need: 7041 ranges, 38.61 GiB pinned, 100.0 % of the non-resident experts (48 of 48 layers have a PCIe share)",
+        "strata generate: expert arena: locked 2 MiB in 1 regions via working-set minimum + VirtualLock (2 MiB of holes); pin by need: 7041 ranges registered (48016 MiB; cap 94.7 GiB (STRATA_ARENA_PIN_GIB=auto: the GPU's shared-memory budget 101.4 GiB - 2.7 GiB in use - 4 GiB)); large pages refused for 50352619520 B (GetLargePageMinimum=2097152, VirtualAlloc error 1314); using 4 KB pages"
+      ],
+      "smoke": {
+        "wall_s": 0.487,
+        "content": "OK.",
+        "cache_n": 0,
+        "predicted_per_second": 35.0
+      }
+    },
+    {
+      "arm": "pbn1_44",
+      "env": {
+        "STRATA_PIN_BY_NEED": "1",
+        "STRATA_ARENA_PIN_GIB": "44"
+      },
+      "pin_lines": [
+        "strata generate: STRATA_ARENA_PIN_GIB=44: the expert arena's pinning is capped",
+        "strata generate: pin by need: 4313 of the 24576 ranked pairs taken as GPU-resident (STRATA_PIN_BY_NEED_SKIP=<n> sets it), 20263 candidates to pin",
+        "strata generate: pin by need: 5633 ranges, 38.61 GiB pinned, 100.0 % of the non-resident experts (48 of 48 layers have a PCIe share)",
+        "strata generate: expert arena: locked 2962 MiB in 1409 regions via working-set minimum + VirtualLock (2962 MiB of holes); pin by need: 5633 ranges registered (45055 MiB; cap 44.0 GiB (STRATA_ARENA_PIN_GIB=44)), the cap was reached; large pages refused for 50352619520 B (GetLargePageMinimum=2097152, VirtualAlloc error 1314); using 4 KB pages"
+      ],
+      "smoke": null
+    },
+    {
+      "arm": "pbn1_0",
+      "env": {
+        "STRATA_PIN_BY_NEED": "1",
+        "STRATA_ARENA_PIN_GIB": "0"
+      },
+      "pin_lines": [
+        "strata generate: STRATA_ARENA_PIN_GIB=0: the whole expert arena is pinned",
+        "strata generate: pin by need: 4313 of the 24576 ranked pairs taken as GPU-resident (STRATA_PIN_BY_NEED_SKIP=<n> sets it), 20263 candidates to pin",
+        "strata generate: pin by need: 7041 ranges, 38.61 GiB pinned, 100.0 % of the non-resident experts (48 of 48 layers have a PCIe share)",
+        "strata generate: expert arena: locked 2 MiB in 1 regions via working-set minimum + VirtualLock (2 MiB of holes); pin by need: 7041 ranges registered (48016 MiB; no cap (STRATA_ARENA_PIN_GIB=0)); large pages refused for 50352619520 B (GetLargePageMinimum=2097152, VirtualAlloc error 1314); using 4 KB pages"
+      ],
+      "smoke": null
+    }
+  ]
+}
