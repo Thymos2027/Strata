@@ -1,0 +1,178 @@
+{
+  "timestamp": "20261209-125508",
+  "reps": 2,
+  "arms": {
+    "mtp_base": {
+      "slots": 6535,
+      "vram_free_loaded_mib": 1663,
+      "overall_median_tok_s": 149.2,
+      "by_prompt": {
+        "code": {
+          "median_tok_s": 152.7,
+          "values_tok_s": [
+            148.4,
+            156.9
+          ],
+          "median_accept_pct": 84.7,
+          "hashes": [
+            "44eb39a5aa166ca3",
+            "c6f63f5a06eaa208"
+          ]
+        },
+        "prose": {
+          "median_tok_s": 127.9,
+          "values_tok_s": [
+            125.4,
+            130.3
+          ],
+          "median_accept_pct": 77.2,
+          "hashes": [
+            "2330b6d83eb9f1e2",
+            "d7b791b970b31a57"
+          ]
+        },
+        "json": {
+          "median_tok_s": 153.5,
+          "values_tok_s": [
+            157.1,
+            149.9
+          ],
+          "median_accept_pct": 82.9,
+          "hashes": [
+            "4b3050e500eb46c9",
+            "76d328c568455f56"
+          ]
+        }
+      }
+    },
+    "mtp_lowres": {
+      "slots": 6603,
+      "vram_free_loaded_mib": 1413,
+      "overall_median_tok_s": 160.4,
+      "by_prompt": {
+        "code": {
+          "median_tok_s": 162.4,
+          "values_tok_s": [
+            158.1,
+            166.8
+          ],
+          "median_accept_pct": 81.6,
+          "hashes": [
+            "44eb39a5aa166ca3",
+            "db3ec008ea4507f1"
+          ]
+        },
+        "prose": {
+          "median_tok_s": 134.9,
+          "values_tok_s": [
+            129.2,
+            140.6
+          ],
+          "median_accept_pct": 71.6,
+          "hashes": [
+            "881bf0103695db02",
+            "d2f7401b42e9d430"
+          ]
+        },
+        "json": {
+          "median_tok_s": 169.4,
+          "values_tok_s": [
+            162.7,
+            176.1
+          ],
+          "median_accept_pct": 81.7,
+          "hashes": [
+            "b3a44718368cef86",
+            "dc68949c1bfa3686"
+          ]
+        }
+      }
+    },
+    "mtp_tuned": {
+      "slots": 6631,
+      "vram_free_loaded_mib": 1373,
+      "overall_median_tok_s": 162.1,
+      "by_prompt": {
+        "code": {
+          "median_tok_s": 162.1,
+          "values_tok_s": [
+            161.9,
+            162.3
+          ],
+          "median_accept_pct": 75.8,
+          "hashes": [
+            "191b12b4e417a39f",
+            "1bd6453a767a36a8"
+          ]
+        },
+        "prose": {
+          "median_tok_s": 139.2,
+          "values_tok_s": [
+            143.4,
+            135.1
+          ],
+          "median_accept_pct": 63.8,
+          "hashes": [
+            "a42d308ae59bff3b",
+            "ae17f40104525ded"
+          ]
+        },
+        "json": {
+          "median_tok_s": 182.9,
+          "values_tok_s": [
+            180.6,
+            185.2
+          ],
+          "median_accept_pct": 80.7,
+          "hashes": [
+            "a0d7766f335b1142",
+            "a290b604ea592ad2"
+          ]
+        }
+      }
+    },
+    "mtp_tuned_cost": {
+      "slots": 6626,
+      "vram_free_loaded_mib": 1387,
+      "overall_median_tok_s": 167.4,
+      "by_prompt": {
+        "code": {
+          "median_tok_s": 167.4,
+          "values_tok_s": [
+            163.2,
+            171.6
+          ],
+          "median_accept_pct": 75.5,
+          "hashes": [
+            "9417633114c3a944",
+            "a1f3b2b9be69086e"
+          ]
+        },
+        "prose": {
+          "median_tok_s": 138.2,
+          "values_tok_s": [
+            139.1,
+            137.3
+          ],
+          "median_accept_pct": 54.8,
+          "hashes": [
+            "4bccbdc978a1cb3f",
+            "4ea3a378c5b639d4"
+          ]
+        },
+        "json": {
+          "median_tok_s": 176.4,
+          "values_tok_s": [
+            174.8,
+            178.0
+          ],
+          "median_accept_pct": 75.2,
+          "hashes": [
+            "4c831aeb6dd20820",
+            "a290b604ea592ad2"
+          ]
+        }
+      }
+    }
+  }
+}

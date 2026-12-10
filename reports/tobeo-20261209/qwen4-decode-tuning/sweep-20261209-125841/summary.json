@@ -1,0 +1,221 @@
+{
+  "timestamp": "20261209-125841",
+  "reps": 2,
+  "arms": {
+    "mtp_tuned_cost": {
+      "slots": 6616,
+      "vram_free_loaded_mib": 1361,
+      "overall_median_tok_s": 164.1,
+      "by_prompt": {
+        "code": {
+          "median_tok_s": 164.1,
+          "values_tok_s": [
+            160.1,
+            168.2
+          ],
+          "median_accept_pct": 74.1,
+          "hashes": [
+            "596f8f327ab6fdab",
+            "f60d87336a96a0cb"
+          ]
+        },
+        "prose": {
+          "median_tok_s": 149.9,
+          "values_tok_s": [
+            145.7,
+            154.2
+          ],
+          "median_accept_pct": 66.3,
+          "hashes": [
+            "1087519dd463b02a",
+            "f6f882cff10aa70d"
+          ]
+        },
+        "json": {
+          "median_tok_s": 180.7,
+          "values_tok_s": [
+            176.6,
+            184.8
+          ],
+          "median_accept_pct": 75.6,
+          "hashes": [
+            "1e859e7f43c56104",
+            "a290b604ea592ad2"
+          ]
+        }
+      }
+    },
+    "df2_c035": {
+      "slots": 6738,
+      "vram_free_loaded_mib": 1464,
+      "overall_median_tok_s": 226.8,
+      "by_prompt": {
+        "code": {
+          "median_tok_s": 226.8,
+          "values_tok_s": [
+            219.1,
+            234.4
+          ],
+          "median_accept_pct": 72.3,
+          "hashes": [
+            "3eba95bf84a2a6b3",
+            "7e84644d4a4bbcb7"
+          ]
+        },
+        "prose": {
+          "median_tok_s": 162.6,
+          "values_tok_s": [
+            158.2,
+            167.0
+          ],
+          "median_accept_pct": 56.3,
+          "hashes": [
+            "4f20f02f233aff85",
+            "ee41c63474da1f66"
+          ]
+        },
+        "json": {
+          "median_tok_s": 247.2,
+          "values_tok_s": [
+            250.4,
+            243.9
+          ],
+          "median_accept_pct": 76.6,
+          "hashes": [
+            "dc68949c1bfa3686",
+            "f27937065b1aff92"
+          ]
+        }
+      }
+    },
+    "df2_c050": {
+      "slots": 6714,
+      "vram_free_loaded_mib": 1534,
+      "overall_median_tok_s": 226.9,
+      "by_prompt": {
+        "code": {
+          "median_tok_s": 230.7,
+          "values_tok_s": [
+            214.1,
+            247.3
+          ],
+          "median_accept_pct": 80.7,
+          "hashes": [
+            "c8bdfc62b60dfa11",
+            "d47e041af734d2c6"
+          ]
+        },
+        "prose": {
+          "median_tok_s": 152.8,
+          "values_tok_s": [
+            145.4,
+            160.1
+          ],
+          "median_accept_pct": 69.8,
+          "hashes": [
+            "9320c4b740684e7a",
+            "e8e9ee6098dd7f38"
+          ]
+        },
+        "json": {
+          "median_tok_s": 249.9,
+          "values_tok_s": [
+            239.8,
+            260.0
+          ],
+          "median_accept_pct": 84.8,
+          "hashes": [
+            "93557e4eb1ecccb2",
+            "bf012cda7e547ac9"
+          ]
+        }
+      }
+    },
+    "df2_c035_tuned": {
+      "slots": 6741,
+      "vram_free_loaded_mib": 1460,
+      "overall_median_tok_s": 214.6,
+      "by_prompt": {
+        "code": {
+          "median_tok_s": 216.5,
+          "values_tok_s": [
+            197.0,
+            236.0
+          ],
+          "median_accept_pct": 71.0,
+          "hashes": [
+            "0ec4e0b7f7a2c1f2",
+            "3e663ba1f2bf521c"
+          ]
+        },
+        "prose": {
+          "median_tok_s": 156.1,
+          "values_tok_s": [
+            160.2,
+            152.0
+          ],
+          "median_accept_pct": 52.0,
+          "hashes": [
+            "8fe3f9540170f562",
+            "ebc4848cadd9d15d"
+          ]
+        },
+        "json": {
+          "median_tok_s": 237.9,
+          "values_tok_s": [
+            243.7,
+            232.1
+          ],
+          "median_accept_pct": 78.5,
+          "hashes": [
+            "4b3050e500eb46c9",
+            "558d0ad5e350df5a"
+          ]
+        }
+      }
+    },
+    "df2_c050_tuned": {
+      "slots": 6722,
+      "vram_free_loaded_mib": 1509,
+      "overall_median_tok_s": 224.0,
+      "by_prompt": {
+        "code": {
+          "median_tok_s": 224.0,
+          "values_tok_s": [
+            212.1,
+            235.9
+          ],
+          "median_accept_pct": 81.6,
+          "hashes": [
+            "1e7be91896848f1c",
+            "5a4885ffcc0497fe"
+          ]
+        },
+        "prose": {
+          "median_tok_s": 165.6,
+          "values_tok_s": [
+            163.1,
+            168.0
+          ],
+          "median_accept_pct": 70.7,
+          "hashes": [
+            "07f77358d0d5340e",
+            "3a8bd51052668f96"
+          ]
+        },
+        "json": {
+          "median_tok_s": 243.1,
+          "values_tok_s": [
+            246.8,
+            239.3
+          ],
+          "median_accept_pct": 81.4,
+          "hashes": [
+            "c789000fae3f6f7c",
+            "dc68949c1bfa3686"
+          ]
+        }
+      }
+    }
+  }
+}
